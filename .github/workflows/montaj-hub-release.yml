@@ -1,19 +1,25 @@
-name: Montaj Hub release
-# Private montaj-hub manbasidan Hustler relizi (private repo Actions'iga bog'liq emas):
-#   1) montaj-hub kodi MONTAJ_HUB_TOKEN (faqat o'qish) bilan olinadi — log'ga chiqmaydi, commit qilinmaydi;
-#   2) MEYOR_BUILD_KEY bilan build-inputs/montaj-hub-<versiya>.enc yasaladi va commit qilinadi;
-#   3) "Build and publish product" (product-release.yml) ishga tushiriladi — u uch platformada yig'adi,
-#      relizni chiqaradi va catalog.json'ni yangilaydi.
-# Ishga tushirish: Actions → "Montaj Hub release" → Run workflow, yoki requests/montaj-hub.json'ni
-# {"version": "X.Y.Z", "ref": "main"} bilan yangilab push qilish.
+name: Private source release
+# Private manbadan Hustler relizi (private repo Actions'iga bog'liq emas):
+#   1) mahsulot kodi MONTAJ_HUB_TOKEN bilan olinadi (fine-grained, Contents: Read-only; montaj-hub, uzscribe,
+#      Meyor repo'lari) — log'ga chiqmaydi, commit qilinmaydi;
+#   2) MEYOR_BUILD_KEY bilan build-inputs/<mahsulot>-<versiya>.enc yasaladi va commit qilinadi;
+#   3) mahsulotning mavjud build workflow'i ishga tushiriladi:
+#        montaj-hub → product-release.yml, uzscribe (Swible) → uzscribe-build.yml, meyor (Hustler) → meyor-build.yml.
+# Ishga tushirish: Actions → "Private source release" → Run workflow, yoki requests/montaj-hub.json'ni
+# {"version": "X.Y.Z", "ref": "main"} bilan yangilab push qilish (faqat montaj-hub).
 on:
   workflow_dispatch:
     inputs:
+      product:
+        description: Mahsulot
+        type: choice
+        default: montaj-hub
+        options: [montaj-hub, uzscribe, meyor]
       version:
         description: Versiya, masalan 0.1.0 (har reliz uchun yangi)
         required: true
       ref:
-        description: montaj-hub branch, tag yoki commit
+        description: Manba branch, tag yoki commit
         required: false
         default: main
   push:
@@ -23,7 +29,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: montaj-hub-release
+  group: private-source-release
   cancel-in-progress: false
 jobs:
   input:
@@ -34,28 +40,35 @@ jobs:
       - name: So'rovni o'qish
         id: req
         env:
+          IN_PRODUCT: ${{ inputs.product }}
           IN_VERSION: ${{ inputs.version }}
           IN_REF: ${{ inputs.ref }}
           HAS_TOKEN: ${{ secrets.MONTAJ_HUB_TOKEN != '' }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
+            p=montaj-hub
             v=$(python3 -c "import json;print(json.load(open('requests/montaj-hub.json'))['version'])")
             r=$(python3 -c "import json;print(json.load(open('requests/montaj-hub.json')).get('ref','main'))")
           else
-            v="$IN_VERSION"; r="${IN_REF:-main}"
+            p="${IN_PRODUCT:-montaj-hub}"; v="$IN_VERSION"; r="${IN_REF:-main}"
           fi
+          case "$p" in
+            montaj-hub) repo=Azizbek-dsgn/montaj-hub; title="Montaj Hub" ;;
+            uzscribe)   repo=Azizbek-dsgn/uzscribe;   title="Swible" ;;
+            meyor)      repo=Azizbek-dsgn/Meyor;      title="Hustler" ;;
+            *) echo "::error::Mahsulot noto'g'ri: $p"; exit 1 ;;
+          esac
           [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Versiya X.Y.Z ko'rinishida bo'lsin: $v"; exit 1; }
           [[ "$r" =~ ^[A-Za-z0-9._/-]{1,100}$ ]] || { echo "::error::ref noto'g'ri: $r"; exit 1; }
-          [ ! -e "build-inputs/montaj-hub-$v.enc" ] || { echo "::error::montaj-hub $v allaqachon chiqarilgan — yangi versiya yozing"; exit 1; }
-          [ "$HAS_TOKEN" = true ] || { echo "::error::MONTAJ_HUB_TOKEN secret'i yo'q (montaj-hub uchun Contents: Read-only fine-grained token)"; exit 1; }
-          echo "version=$v" >> "$GITHUB_OUTPUT"
-          echo "ref=$r" >> "$GITHUB_OUTPUT"
+          [ ! -e "build-inputs/$p-$v.enc" ] || { echo "::error::$p $v allaqachon chiqarilgan — yangi versiya yozing"; exit 1; }
+          [ "$HAS_TOKEN" = true ] || { echo "::error::MONTAJ_HUB_TOKEN secret'i yo'q (Contents: Read-only fine-grained token)"; exit 1; }
+          { echo "product=$p"; echo "repo=$repo"; echo "title=$title"; echo "version=$v"; echo "ref=$r"; } >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         with:
-          repository: Azizbek-dsgn/montaj-hub
+          repository: ${{ steps.req.outputs.repo }}
           ref: ${{ steps.req.outputs.ref }}
           token: ${{ secrets.MONTAJ_HUB_TOKEN }}
-          path: montaj-hub-src
+          path: private-src
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -64,28 +77,37 @@ jobs:
         id: enc
         env:
           MEYOR_BUILD_KEY: ${{ secrets.MEYOR_BUILD_KEY }}
+          PRODUCT: ${{ steps.req.outputs.product }}
           VERSION: ${{ steps.req.outputs.version }}
         run: |
           python -m pip install --quiet cryptography
-          python build-tools/encrypt-source.py montaj-hub-src montaj-hub "$VERSION" "build-inputs/montaj-hub-$VERSION.enc" > "$RUNNER_TEMP/enc.txt"
-          rm -rf montaj-hub-src
+          python build-tools/encrypt-source.py private-src "$PRODUCT" "$VERSION" "build-inputs/$PRODUCT-$VERSION.enc" > "$RUNNER_TEMP/enc.txt"
+          rm -rf private-src
           grep -E '^(product|version|revision|sha256)=' "$RUNNER_TEMP/enc.txt"
           echo "sha256=$(sed -n 's/^sha256=//p' "$RUNNER_TEMP/enc.txt")" >> "$GITHUB_OUTPUT"
       - name: Shifrlangan manbani commit qilish
         env:
+          PRODUCT: ${{ steps.req.outputs.product }}
+          TITLE: ${{ steps.req.outputs.title }}
           VERSION: ${{ steps.req.outputs.version }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "build-inputs/montaj-hub-$VERSION.enc"
-          git commit -m "Montaj Hub $VERSION build input"
+          git add "build-inputs/$PRODUCT-$VERSION.enc"
+          git commit -m "$TITLE $VERSION build input"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep $((i * 5)); done
       - name: Build va relizni boshlash
         env:
           GH_TOKEN: ${{ github.token }}
+          PRODUCT: ${{ steps.req.outputs.product }}
           VERSION: ${{ steps.req.outputs.version }}
           SHA: ${{ steps.enc.outputs.sha256 }}
         run: |
-          gh workflow run product-release.yml --repo "$GITHUB_REPOSITORY" --ref main \
-            -f product=montaj-hub -f version="$VERSION" -f input_sha256="$SHA"
-          echo "Build boshlandi: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/workflows/product-release.yml" >> "$GITHUB_STEP_SUMMARY"
+          case "$PRODUCT" in
+            montaj-hub) wf=product-release.yml; extra=(-f product=montaj-hub) ;;
+            uzscribe)   wf=uzscribe-build.yml;  extra=() ;;
+            meyor)      wf=meyor-build.yml;     extra=(-f platform=all) ;;
+          esac
+          gh workflow run "$wf" --repo "$GITHUB_REPOSITORY" --ref main "${extra[@]}" \
+            -f version="$VERSION" -f input_sha256="$SHA"
+          echo "Build boshlandi: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/workflows/$wf" >> "$GITHUB_STEP_SUMMARY"
