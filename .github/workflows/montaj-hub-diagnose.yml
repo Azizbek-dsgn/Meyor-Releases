@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: Azizbek-dsgn/montaj-hub
           token: ${{ secrets.MONTAJ_HUB_TOKEN }}
