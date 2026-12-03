@@ -22,6 +22,10 @@ on:
         description: Manba branch, tag yoki commit
         required: false
         default: main
+      via_montaj_hub:
+        description: Manba montaj-hub repo'sidagi release-src/<mahsulot>-<versiya> branch'ida (token boshqa repo'ni o'qimasa)
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['requests/montaj-hub.json']
@@ -43,6 +47,7 @@ jobs:
           IN_PRODUCT: ${{ inputs.product }}
           IN_VERSION: ${{ inputs.version }}
           IN_REF: ${{ inputs.ref }}
+          IN_VIA: ${{ inputs.via_montaj_hub }}
           HAS_TOKEN: ${{ secrets.MONTAJ_HUB_TOKEN != '' }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
@@ -58,6 +63,11 @@ jobs:
             meyor)      repo=Azizbek-dsgn/Meyor;      title="Hustler" ;;
             *) echo "::error::Mahsulot noto'g'ri: $p"; exit 1 ;;
           esac
+          if [ "$IN_VIA" = true ] && [ "$p" != montaj-hub ]; then
+            # Montaj Hub kodi boshqa mahsulot nomi bilan chiqib ketmasligi uchun faqat maxsus branch.
+            [[ "$r" == "release-src/$p-$v" ]] || { echo "::error::via_montaj_hub uchun ref aynan release-src/$p-$v bo'lsin"; exit 1; }
+            repo=Azizbek-dsgn/montaj-hub
+          fi
           [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Versiya X.Y.Z ko'rinishida bo'lsin: $v"; exit 1; }
           [[ "$r" =~ ^[A-Za-z0-9._/-]{1,100}$ ]] || { echo "::error::ref noto'g'ri: $r"; exit 1; }
           [ ! -e "build-inputs/$p-$v.enc" ] || { echo "::error::$p $v allaqachon chiqarilgan — yangi versiya yozing"; exit 1; }
