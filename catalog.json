@@ -147,35 +147,38 @@
       }
     },
     "montaj-hub": {
-      "name": "Montaj Hub",
+      "name": "Crewly",
       "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
       "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limi uchun email orqali kirish kerak.",
       "host": "Mustaqil ilova",
       "mac": {
-        "app": "Montaj Hub.app",
-        "bundleId": "com.meyorvision.montajhub"
+        "app": "Crewly.app",
+        "bundleId": "com.meyorvision.montajhub",
+        "previous": [
+          "Montaj Hub.app"
+        ]
       },
       "win": {
         "exe": "montaj-hub.exe"
       },
-      "version": "0.3.0",
-      "revision": "457b3ded790d53ae19fbb67fbe38cea65f8e16e3",
+      "version": "0.3.1",
+      "revision": "a4ec65417d26cf2376dd66af0837c6a89bc0095f",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.0-457b3de/montaj-hub-0.3.0-mac-arm64.zip",
-          "bytes": 146727764,
-          "sha256": "5f906f761fa1c76be71b34ae4b6cdae03245785617f4eb74d0ec179e543aafea"
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.1-a4ec654/montaj-hub-0.3.1-mac-arm64.zip",
+          "bytes": 146723479,
+          "sha256": "e3e3417ffcb99170b1b51e7a57a6afa7557ba6b349c66aa9f3a2f70254f99c73"
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.0-457b3de/montaj-hub-0.3.0-mac-x64.zip",
-          "bytes": 156532437,
-          "sha256": "ff720c99b6fc983023605fc9f433bddbe8ff41968cd1d156d8d5de849e1ff7f0"
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.1-a4ec654/montaj-hub-0.3.1-mac-x64.zip",
+          "bytes": 156528298,
+          "sha256": "041143ec541f883cf542203238b1c77ecdbe87c1fb80db1cb55ccc4f7fbce2d8"
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.0-457b3de/montaj-hub-0.3.0-win-x64.zip",
-          "bytes": 183851036,
-          "sha256": "b86692eece140da7de78d3c5664ff38023ad49866664c0267f25208f8307a063"
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.3.1-a4ec654/montaj-hub-0.3.1-win-x64.zip",
+          "bytes": 183851894,
+          "sha256": "1dba1cea583e4f320a336bcf214e12f06810287ef0f77ece334b32647fe66824"
         }
       }
     }
