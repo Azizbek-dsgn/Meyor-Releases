@@ -1,0 +1,18 @@
+.oauth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:radial-gradient(60% 40% at 50% 0%,rgba(255,255,255,.08),transparent 70%)}
+.oauth .card{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px;box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.oauth .brand{margin:0 0 22px}
+.oauth h1{font-size:24px;letter-spacing:-.03em;line-height:1.2;margin:0 0 8px;overflow-wrap:anywhere}
+.oauth .lead{color:var(--soft);margin:0 0 14px;overflow-wrap:anywhere}
+.oauth .muted{color:var(--muted);margin:0 0 18px}
+.oauth .perm{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 18px;color:var(--soft);font-size:15px}
+.oauth .err{color:#ff9b9b;margin:12px 0 0;font-size:14px}
+.oauth [hidden]{display:none!important}
+.oauth .btn{display:block;width:100%;padding:13px 18px;margin:0 0 10px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-weight:600;font-size:15px;font-family:inherit;cursor:pointer}
+.oauth .btn:hover{border-color:rgba(255,255,255,.35)}
+.oauth .btn.primary{background:var(--text);color:#000;border-color:var(--text)}
+.oauth .btn:disabled{opacity:.5;cursor:default}
+.oauth .row{display:flex;gap:10px}.oauth .row .btn{margin:0}
+.oauth input{width:100%;padding:13px 14px;margin:0 0 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px;font-family:inherit}
+.oauth input:focus{outline:2px solid rgba(255,255,255,.35)}
+.oauth .link{background:none;border:0;color:var(--muted);font-size:14px;font-family:inherit;text-decoration:underline;cursor:pointer;padding:8px 0;margin-top:6px}
+.oauth .link:hover{color:var(--text)}

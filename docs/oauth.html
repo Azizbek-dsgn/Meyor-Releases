@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://jqlqsejoblnzxbnwpvvr.supabase.co; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Hustler — Ruxsat berish</title>
+<link rel="icon" href="hustler.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="oauth.css">
+</head>
+<body>
+<main class="oauth">
+  <div class="card">
+    <a class="brand" href="index.html"><img src="hustler.png" alt=""><span><strong>Hustler</strong><small>by Meyor Vision</small></span></a>
+
+    <section id="s-loading"><p class="muted">Yuklanmoqda…</p></section>
+
+    <section id="s-error" hidden>
+      <h1>Xatolik</h1>
+      <p id="error-text" class="err" role="alert"></p>
+    </section>
+
+    <section id="s-signin" hidden>
+      <h1>Hustler’ga kiring</h1>
+      <p class="muted">Davom etish uchun akkauntingizga kiring.</p>
+      <button id="btn-google" class="btn primary" type="button">Google bilan kirish</button>
+      <button id="btn-email" class="btn" type="button">Email kodi bilan kirish</button>
+      <p id="signin-msg" class="err" role="alert" hidden></p>
+    </section>
+
+    <section id="s-email" hidden>
+      <h1>Email kodi</h1>
+      <p class="muted">Emailingizni kiriting, biz 6 xonali kod yuboramiz.</p>
+      <form id="f-email">
+        <input id="in-email" type="email" required autocomplete="email" inputmode="email" placeholder="siz@example.com">
+        <button class="btn primary" type="submit">Kod yuborish</button>
+      </form>
+      <p id="email-msg" class="err" role="alert" hidden></p>
+      <button id="back-email" class="link" type="button">Orqaga</button>
+    </section>
+
+    <section id="s-code" hidden>
+      <h1>Kodni kiriting</h1>
+      <p class="muted"><span id="code-to"></span> manziliga 6 xonali kod yubordik.</p>
+      <form id="f-code">
+        <input id="in-code" type="text" required autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="123456">
+        <button class="btn primary" type="submit">Tasdiqlash</button>
+      </form>
+      <p id="code-msg" class="err" role="alert" hidden></p>
+      <button id="back-code" class="link" type="button">Orqaga</button>
+    </section>
+
+    <section id="s-consent" hidden>
+      <h1><span id="client-name"></span></h1>
+      <p class="lead"><span id="user-email"></span> sifatida</p>
+      <p class="perm">Bu ilova Hustler orqali kompyuteringizdagi ilovalarni boshqarishga ruxsat so‘ramoqda.</p>
+      <div class="row">
+        <button id="btn-allow" class="btn primary" type="button">Ruxsat berish</button>
+        <button id="btn-deny" class="btn" type="button">Rad etish</button>
+      </div>
+      <p id="consent-msg" class="err" role="alert" hidden></p>
+      <button id="btn-switch" class="link" type="button">Boshqa akkaunt</button>
+    </section>
+
+    <section id="s-done" hidden>
+      <p class="muted">Yo‘naltirilmoqda…</p>
+    </section>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.86.0/dist/umd/supabase.js"></script>
+<script src="oauth.js"></script>
+</body>
+</html>
