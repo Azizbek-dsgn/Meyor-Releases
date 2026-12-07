@@ -5,6 +5,7 @@
 //   POST /hustler-mcp                                        MCP JSON-RPC (single or batch), JSON responses
 // No dependencies. Tokens, emails and request/response bodies are never logged.
 import {
+  apiKey,
   bearerToken,
   handleRequestText,
   protectedResourceMetadata,
@@ -18,9 +19,13 @@ import {
 } from './logic.ts';
 
 const PROJECT_URL = 'https://jqlqsejoblnzxbnwpvvr.supabase.co';
-const PUBLISHABLE_KEY = 'sb_publishable_pq37FeIF6hrDR4RYizeTtw_luRhsmPI';
+// Same publishable key Hustler ships (src/supabase-auth.cjs).
+const HUSTLER_PUBLISHABLE_KEY = 'sb_publishable_pq37FeIF6hrDR4RYizeTtw_luRhsmPI';
 const SUPABASE_URL = (Deno.env.get('SUPABASE_URL') || PROJECT_URL).replace(/\/+$/, '');
-const API_KEY = Deno.env.get('SUPABASE_ANON_KEY') || PUBLISHABLE_KEY;
+const API_KEY = apiKey({
+  publishableKeys: Deno.env.get('SUPABASE_PUBLISHABLE_KEYS'),
+  anonKey: Deno.env.get('SUPABASE_ANON_KEY'),
+}, HUSTLER_PUBLISHABLE_KEY);
 const MAX_BODY = 2 * 1024 * 1024; // the relay itself caps requests at 1 MB
 
 const CORS = {

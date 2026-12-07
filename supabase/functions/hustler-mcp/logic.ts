@@ -10,6 +10,8 @@ export const WAIT_MS = 125_000;
 // tools/list must stay snappy: if Hustler looks online but does not answer quickly, use the cached catalog.
 export const LIST_WAIT_MS = 20_000;
 const MAX_RESULT_FAILURES = 5;
+// Every batch element can cost several relay RPCs, so a batch is capped.
+export const MAX_BATCH = 20;
 
 export const STATUS_TOOL = 'hustler_status';
 
@@ -96,11 +98,19 @@ export async function handleRequestText(text: string, deps: RelayDeps): Promise<
   }
   if (Array.isArray(msg)) {
     if (msg.length === 0) return { status: 400, body: fail(null, -32600, 'Invalid Request') };
-    const answers = (await Promise.all(msg.map((m) => handleMessage(m, deps)))).filter((a) => a !== null);
+    if (msg.length > MAX_BATCH) return { status: 400, body: fail(null, -32600, 'Batch too large') };
+    const shared = withSharedState(deps);
+    const answers = (await Promise.all(msg.map((m) => handleMessage(m, shared)))).filter((a) => a !== null);
     return answers.length ? { status: 200, body: answers } : { status: 202, body: null };
   }
-  const answer = await handleMessage(msg, deps);
+  const answer = await handleMessage(msg, withSharedState(deps));
   return answer === null ? { status: 202, body: null } : { status: 200, body: answer };
+}
+
+/** The relay state is read at most once per HTTP request and shared by all its messages. */
+function withSharedState(deps: RelayDeps): RelayDeps {
+  let state: Promise<RelayState> | null = null;
+  return { ...deps, state: () => (state ??= deps.state()) };
 }
 
 /** One JSON-RPC message → its response, or null for notifications and client responses. */
@@ -283,6 +293,31 @@ export function route(pathname: string): 'mcp' | 'metadata' | null {
   p = trimSlash(p);
   if (p === '') return 'mcp';
   if (p === WELL_KNOWN || p === WELL_KNOWN + '/functions/v1/hustler-mcp') return 'metadata';
+  return null;
+}
+
+/**
+ * The `apikey` sent to Supabase Auth and PostgREST. A publishable key comes first (legacy JWT keys may be disabled on
+ * the project, and then Auth rejects every caller): `SUPABASE_PUBLISHABLE_KEYS` from the Edge runtime (a JSON object
+ * of name → key, a JSON array, or a plain key), else the shipped constant. The legacy anon key is the last resort.
+ */
+export function apiKey(env: { publishableKeys?: string; anonKey?: string }, fallbackPublishable: string): string {
+  return publishableFromEnv(env.publishableKeys) || fallbackPublishable || env.anonKey || '';
+}
+
+function publishableFromEnv(raw: string | undefined): string | null {
+  if (!raw || !raw.trim()) return null;
+  const isKey = (v: unknown): v is string => typeof v === 'string' && v.startsWith('sb_publishable_');
+  if (isKey(raw.trim())) return raw.trim();
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    return null;
+  }
+  if (isKey(parsed)) return parsed;
+  if (Array.isArray(parsed)) return parsed.find(isKey) ?? null;
+  if (isObj(parsed)) return isKey(parsed.default) ? parsed.default : Object.values(parsed).find(isKey) ?? null;
   return null;
 }
 

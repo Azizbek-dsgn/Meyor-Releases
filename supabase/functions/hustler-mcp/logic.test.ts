@@ -2,9 +2,11 @@
 //   deno test supabase/functions/hustler-mcp/logic.test.ts
 import { assert, assertEquals } from 'jsr:@std/assert@1.0.13';
 import {
+  apiKey,
   bearerToken,
   handleRequestText,
   LIST_WAIT_MS,
+  MAX_BATCH,
   POLL_MS,
   protectedResourceMetadata,
   PROTOCOL_VERSIONS,
@@ -291,6 +293,48 @@ Deno.test('batch of only notifications: 202', async () => {
   assertEquals(out, { status: 202, body: null });
 });
 
+// Counts every relay RPC the logic makes.
+function counted(deps: RelayDeps) {
+  const n = { state: 0, submit: 0, result: 0 };
+  const d: RelayDeps = {
+    ...deps,
+    state: () => (n.state++, deps.state()),
+    submit: (r) => (n.submit++, deps.submit(r)),
+    result: (id) => (n.result++, deps.result(id)),
+  };
+  return { deps: d, n };
+}
+
+Deno.test('batch of exactly 20 elements is accepted', async () => {
+  assertEquals(MAX_BATCH, 20);
+  const f = fake({ state: { online: false } });
+  const c = counted(f.deps);
+  const batch = Array.from({ length: 20 }, (_, i) => rpc(i, 'tools/call', { name: 'hustler_status' }));
+  const out = await call(c.deps, batch);
+  assertEquals(out.status, 200);
+  assertEquals(body(out).length, 20);
+  assertEquals(body(out)[19].id, 19);
+  assertEquals(c.n.state, 1, 'state is read once per HTTP request');
+});
+
+Deno.test('batch of 21 elements is rejected with one -32600 and no relay calls', async () => {
+  const f = fake({ state: { online: true }, reply: (req) => ({ jsonrpc: '2.0', id: req.id, result: {} }) });
+  const c = counted(f.deps);
+  const batch = Array.from({ length: 21 }, (_, i) => rpc(i, 'tools/call', { name: 'app_a' }));
+  const out = await call(c.deps, batch);
+  assertEquals(out.status, 400);
+  assertEquals(out.body, { jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Batch too large' } });
+  assertEquals(c.n, { state: 0, submit: 0, result: 0 });
+});
+
+Deno.test('state is shared across a batch (tools/list + hustler_status)', async () => {
+  const f = fake({ state: { online: false, tools: [toolA] } });
+  const c = counted(f.deps);
+  const out = await call(c.deps, [rpc(1, 'tools/list'), rpc(2, 'tools/call', { name: 'hustler_status' })]);
+  assertEquals(body(out).length, 2);
+  assertEquals(c.n.state, 1);
+});
+
 Deno.test('unknown method: -32601', async () => {
   const f = fake({});
   const b = body(await call(f.deps, rpc(50, 'resources/list')));
@@ -375,4 +419,25 @@ Deno.test('relayErrorCode: PostgREST exception message', () => {
   assertEquals(relayErrorCode({ message: 'permission denied for function x' }), null);
   assertEquals(relayErrorCode(null), null);
   assertEquals(relayErrorCode('OFFLINE'), null);
+});
+
+Deno.test('apiKey: publishable key from env first, then the constant, anon key only as last resort', () => {
+  const PUB = 'sb_publishable_env';
+  const CONST = 'sb_publishable_const';
+  const ANON = 'eyJ.legacy.anon';
+  // SUPABASE_PUBLISHABLE_KEYS as a JSON object (default preferred), array or plain string
+  assertEquals(
+    apiKey({ publishableKeys: JSON.stringify({ other: 'sb_publishable_o', default: PUB }), anonKey: ANON }, CONST),
+    PUB,
+  );
+  assertEquals(apiKey({ publishableKeys: JSON.stringify({ k: PUB }), anonKey: ANON }, CONST), PUB);
+  assertEquals(apiKey({ publishableKeys: JSON.stringify([PUB]), anonKey: ANON }, CONST), PUB);
+  assertEquals(apiKey({ publishableKeys: PUB, anonKey: ANON }, CONST), PUB);
+  // absent or unusable env → constant, even when the legacy anon key is set
+  assertEquals(apiKey({ anonKey: ANON }, CONST), CONST);
+  assertEquals(apiKey({ publishableKeys: '{bad json', anonKey: ANON }, CONST), CONST);
+  assertEquals(apiKey({ publishableKeys: JSON.stringify({ default: '' }), anonKey: ANON }, CONST), CONST);
+  // no publishable key anywhere → legacy anon key
+  assertEquals(apiKey({ anonKey: ANON }, ''), ANON);
+  assertEquals(apiKey({}, ''), '');
 });
