@@ -13,7 +13,7 @@
 </head>
 <body>
 <main class="oauth">
-  <div class="card">
+  <div class="card" id="card">
     <a class="brand" href="index.html"><img src="hustler.png" alt=""><span><strong>Hustler</strong><small>by Meyor Vision</small></span></a>
 
     <section id="s-loading"><p class="muted">Yuklanmoqda…</p></section>
@@ -21,13 +21,14 @@
     <section id="s-error" hidden>
       <h1>Xatolik</h1>
       <p id="error-text" class="err" role="alert"></p>
+      <button id="btn-switch-err" class="link" type="button">Boshqa akkaunt</button>
     </section>
 
     <section id="s-signin" hidden>
       <h1>Hustler’ga kiring</h1>
       <p class="muted">Davom etish uchun akkauntingizga kiring.</p>
-      <button id="btn-google" class="btn primary" type="button">Google bilan kirish</button>
-      <button id="btn-email" class="btn" type="button">Email kodi bilan kirish</button>
+      <button id="btn-google" class="btn primary" type="button" hidden>Google bilan kirish</button>
+      <button id="btn-email" class="btn primary" type="button">Email kodi bilan kirish</button>
       <p id="signin-msg" class="err" role="alert" hidden></p>
     </section>
 
@@ -54,9 +55,11 @@
     </section>
 
     <section id="s-consent" hidden>
-      <h1><span id="client-name"></span></h1>
+      <h1><span id="client-name"></span> ruxsat so‘ramoqda</h1>
       <p class="lead"><span id="user-email"></span> sifatida</p>
-      <p class="perm">Bu ilova Hustler orqali kompyuteringizdagi ilovalarni boshqarishga ruxsat so‘ramoqda.</p>
+      <p class="perm">Bu ilova Hustler orqali kompyuteringizdagi ilovalarni siz nomingizdan boshqara oladi. Ruxsatni istalgan vaqt Hustler’da o‘chirishingiz mumkin.</p>
+      <p class="meta" id="host-line" hidden>Ulanish manzili: <span id="client-host"></span></p>
+      <p class="meta" id="scope-line" hidden>Ruxsatlar: <span id="client-scope"></span></p>
       <div class="row">
         <button id="btn-allow" class="btn primary" type="button">Ruxsat berish</button>
         <button id="btn-deny" class="btn" type="button">Rad etish</button>
