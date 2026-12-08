@@ -4,7 +4,7 @@ name: Private source release
 #      Meyor repo'lari) — log'ga chiqmaydi, commit qilinmaydi;
 #   2) MEYOR_BUILD_KEY bilan build-inputs/<mahsulot>-<versiya>.enc yasaladi va commit qilinadi;
 #   3) mahsulotning mavjud build workflow'i ishga tushiriladi:
-#        montaj-hub → product-release.yml, uzscribe (Swible) → uzscribe-build.yml, meyor (Hustler) → meyor-build.yml.
+#        montaj-hub, tempo (Tempass) → product-release.yml, uzscribe (Swible) → uzscribe-build.yml, meyor (Hustler) → meyor-build.yml.
 # Ishga tushirish: Actions → "Private source release" → Run workflow, yoki requests/montaj-hub.json'ni
 # {"version": "X.Y.Z", "ref": "main"} bilan yangilab push qilish (faqat montaj-hub).
 on:
@@ -14,7 +14,7 @@ on:
         description: Mahsulot
         type: choice
         default: montaj-hub
-        options: [montaj-hub, uzscribe, meyor]
+        options: [montaj-hub, uzscribe, meyor, tempo]
       version:
         description: Versiya, masalan 0.1.0 (har reliz uchun yangi)
         required: true
@@ -61,6 +61,7 @@ jobs:
             montaj-hub) repo=Azizbek-dsgn/montaj-hub; title="Montaj Hub" ;;
             uzscribe)   repo=Azizbek-dsgn/uzscribe;   title="Swible" ;;
             meyor)      repo=Azizbek-dsgn/Meyor;      title="Hustler" ;;
+            tempo)      repo=Azizbek-dsgn/tempo;      title="Tempass" ;;
             *) echo "::error::Mahsulot noto'g'ri: $p"; exit 1 ;;
           esac
           if [ "$IN_VIA" = true ] && [ "$p" != montaj-hub ]; then
@@ -117,6 +118,7 @@ jobs:
             montaj-hub) wf=product-release.yml; extra=(-f product=montaj-hub) ;;
             uzscribe)   wf=uzscribe-build.yml;  extra=() ;;
             meyor)      wf=meyor-build.yml;     extra=(-f platform=all) ;;
+            tempo)      wf=product-release.yml; extra=(-f product=tempo) ;;
           esac
           gh workflow run "$wf" --repo "$GITHUB_REPOSITORY" --ref main "${extra[@]}" \
             -f version="$VERSION" -f input_sha256="$SHA"
