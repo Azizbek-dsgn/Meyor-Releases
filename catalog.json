@@ -45,42 +45,42 @@
     }
   },
   "meyor": {
-    "version": "0.9.12",
-    "revision": "f98f5c3474a321f5de021a5dcddcff7a99daac5e",
+    "version": "0.9.13",
+    "revision": "10ecd780cdc2a56a330ab9f84b6c01b0bf574f42",
     "assets": {
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-mac-arm64.dmg",
-        "sha256": "c8436e1334a3e4d273744659fb566621a031e722a37accbc97bab6699b2efd2c",
-        "bytes": 128102933
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-mac-arm64.dmg",
+        "sha256": "43e2b7728f82f3d3383d834188502ccb39665aa3027473f6228f441d3bbe727d",
+        "bytes": 128102972
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-mac-x64.dmg",
-        "sha256": "00a7dae62669da3ee01816494ccd01b9f924df708fb93a96c5e2b9830f9c4fbd",
-        "bytes": 133643277
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-mac-x64.dmg",
+        "sha256": "5d040d73b47b03685833e8bd4911921dfdeaed93d926107c5c794c7e40b864fe",
+        "bytes": 133643287
       },
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-win-x64.exe",
-        "sha256": "699b716bf47de1d39cc84d8c8ad044e32245fc61af00c85abe1c1c6dce61f93d",
-        "bytes": 111625020
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-win-x64.exe",
+        "sha256": "a84a5a05dffbe2f1f9bf2cd3b5aba20634d3388a638cc468fcfd342fd2bdbade",
+        "bytes": 111625275
       }
     },
     "appPatch": {
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-mac-arm64-app.asar",
-        "sha256": "e6b5a14789c80a12b36df4591eec610b41605464d3f119f8f3ea9045843c56cb",
-        "bytes": 666307,
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-mac-arm64-app.asar",
+        "sha256": "addb6458f64b9b4c35c364165a92bfcd4ce6d7b07dc9528add743a42524058b0",
+        "bytes": 667270,
         "electron": "44.7.0"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-mac-x64-app.asar",
-        "sha256": "e6b5a14789c80a12b36df4591eec610b41605464d3f119f8f3ea9045843c56cb",
-        "bytes": 666307,
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-mac-x64-app.asar",
+        "sha256": "addb6458f64b9b4c35c364165a92bfcd4ce6d7b07dc9528add743a42524058b0",
+        "bytes": 667270,
         "electron": "44.7.0"
       },
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.12/Meyor-0.9.12-win-x64-app.asar",
-        "sha256": "e6b5a14789c80a12b36df4591eec610b41605464d3f119f8f3ea9045843c56cb",
-        "bytes": 666307,
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.13/Meyor-0.9.13-win-x64-app.asar",
+        "sha256": "addb6458f64b9b4c35c364165a92bfcd4ce6d7b07dc9528add743a42524058b0",
+        "bytes": 667270,
         "electron": "44.7.0"
       }
     }
