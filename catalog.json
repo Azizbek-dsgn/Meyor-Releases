@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "tempo": {
-    "version": "0.3.3",
-    "revision": "e798175eec128a3d1ecf2609806940039a20aead",
+    "version": "0.3.4",
+    "revision": "b315f37a7bf579da18ad6569b853d753577fdeb0",
     "channel": "beta",
     "assets": {
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.3-e798175/tempo-0.3.3-mac-arm64.dmg",
-        "bytes": 5750336,
-        "sha256": "46b77cbc36317effa001d4bda5d92a705540eb4d54738cf6d6293713bd5e8bb5"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.4-b315f37/tempo-0.3.4-mac-arm64.dmg",
+        "bytes": 5457544,
+        "sha256": "fc83c430dad94c432a1ebb263003e64931cbb9ed9fbf667526db7ee78b3b5ef6"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.3-e798175/tempo-0.3.3-mac-x64.dmg",
-        "bytes": 5923100,
-        "sha256": "74474415ced959732f4aff54e8b8c6fba507881f4d46994004174de9772fca57"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.4-b315f37/tempo-0.3.4-mac-x64.dmg",
+        "bytes": 5630541,
+        "sha256": "4dde85cb5c56ce4d324496d1d1e364165c746904dee970de5a86c252d6cd10a2"
       },
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.3-e798175/tempo-0.3.3-win-x64.exe",
-        "bytes": 3534251,
-        "sha256": "d64501710e7bd251d99f075b63861a2f68b754a0d88b773c1bf6a9d49c699c98"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.4-b315f37/tempo-0.3.4-win-x64.exe",
+        "bytes": 3492066,
+        "sha256": "ffc7d0f4e2db9ffdb2ca2f7e9897f9120e8bb26e05f1491cffc751a068564889"
       }
     }
   },
