@@ -16,6 +16,7 @@ import {
   type RelayState,
   resourceUrl,
   route,
+  STATUS_TOOL,
   TEXT,
   WAIT_MS,
   wwwAuthenticate,
@@ -239,7 +240,13 @@ Deno.test('Uzbek texts are exact', () => {
   );
   assertEquals(TEXT.forbidden, 'Bu asbob internet orqali ishlamaydi.');
   assertEquals(TEXT.rateLimited, 'Juda ko‘p so‘rov: bir daqiqadan keyin urinib ko‘ring.');
-  assertEquals(TEXT.timeout, 'Hustler 2 daqiqa ichida javob bermadi.');
+  assertEquals(
+    TEXT.timeout,
+    'Hustler 2 daqiqa ichida javob bermadi, lekin amal kompyuterda hali bajarilayotgan bo‘lishi mumkin. ' +
+      'Uni shunchaki qayta yubormang: avval hustler_status bilan tekshiring yoki foydalanuvchidan so‘rang.',
+  );
+  // A call can still finish after the AI hears "no answer": the text must stop a blind retry.
+  assert(TEXT.timeout.includes(STATUS_TOOL));
 });
 
 Deno.test('tools/call timeout: gives up at 125 s with the timeout text', async () => {
