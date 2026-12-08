@@ -25,7 +25,9 @@ export const TEXT = {
     'Kompyuteringizdagi Hustler o‘chiq yoki “Bulut orqali ulanish” yoqilmagan. Hustler’ni oching va AI yordamchi bo‘limida yoqing.',
   forbidden: 'Bu asbob internet orqali ishlamaydi.',
   rateLimited: 'Juda ko‘p so‘rov: bir daqiqadan keyin urinib ko‘ring.',
-  timeout: 'Hustler 2 daqiqa ichida javob bermadi.',
+  // The call may still finish on the computer after this answer: the AI must not simply repeat it.
+  timeout: 'Hustler 2 daqiqa ichida javob bermadi, lekin amal kompyuterda hali bajarilayotgan bo‘lishi mumkin. ' +
+    `Uni shunchaki qayta yubormang: avval ${STATUS_TOOL} bilan tekshiring yoki foydalanuvchidan so‘rang.`,
   tooLarge: 'So‘rov juda katta: 1 MB dan oshmasligi kerak.',
 };
 
