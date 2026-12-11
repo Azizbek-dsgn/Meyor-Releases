@@ -111,8 +111,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -148,8 +148,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -179,6 +179,39 @@
           "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.6.2-5978170/montaj-hub-0.6.2-win-x64.zip",
           "bytes": 184170350,
           "sha256": "291d2069c32af5a827ad68b8dd705e95a9a31399361a7d0b1f3558ba38ab48f1"
+        }
+      }
+    },
+    "yukla": {
+      "name": "Yukla",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
+      "host": "Mustaqil ilova",
+      "mac": {
+        "app": "Yukla.app",
+        "bundleId": "com.meyorvision.yukla"
+      },
+      "win": {
+        "exe": "yukla.exe"
+      },
+      "version": "0.1.0",
+      "revision": "a1c96b8d5a6b795653a469ba563c9ac5d45c6a66",
+      "channel": "beta",
+      "assets": {
+        "mac-arm64": {
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.0-a1c96b8/yukla-0.1.0-mac-arm64.zip",
+          "bytes": 144880255,
+          "sha256": "7ca3b3ea8994b42a48ddd31c2ac5c243df8e54c65aab25cac8d2f2e3145d7dcc"
+        },
+        "mac-x64": {
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.0-a1c96b8/yukla-0.1.0-mac-x64.zip",
+          "bytes": 154685866,
+          "sha256": "47fadec58f0443eec9c38e94694bae1b4a74a61156f856e2a1995d5892778698"
+        },
+        "win-x64": {
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.0-a1c96b8/yukla-0.1.0-win-x64.zip",
+          "bytes": 181828391,
+          "sha256": "8fc32ef4d6254656a9b9b8e70f211e7b5e930f5229189938f87ff81d17da7e6d"
         }
       }
     }
