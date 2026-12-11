@@ -111,8 +111,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -148,8 +148,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -184,7 +184,7 @@
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
@@ -197,41 +197,41 @@
       "win": {
         "exe": "downloader.exe"
       },
-      "version": "0.1.7",
-      "revision": "4dd7b7a29c326a63b11077daf431a01ca646a0f6",
+      "version": "0.1.8",
+      "revision": "432789c9f27c65c3e15f91d19f40506d8016cd9b",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-mac-arm64.zip",
-          "bytes": 144852283,
-          "sha256": "0769a39639b9975802d4e10f60142bbcb107438871e72cd6775084e9da0ba8a9",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-mac-arm64.zip",
+          "bytes": 144852377,
+          "sha256": "8b08788339be4894a6c800def7504ae6c7ec45e3cc11055af0a2556d2933f770",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-mac-arm64-patch-from-0.1.6.zip",
-            "bytes": 128924,
-            "sha256": "6b5aabe94d71da9a29d10aa1f9d2237ee2f4e2bdb75bc2dd1d9485781779bd78",
-            "from": "0.1.6"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-mac-arm64-patch-from-0.1.7.zip",
+            "bytes": 129054,
+            "sha256": "5bbae363be10d08c9c9c9c968d8ae86f7923a596ffc84ade17ba3d82037036ff",
+            "from": "0.1.7"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-mac-x64.zip",
-          "bytes": 154657845,
-          "sha256": "6d9438bfcc9c0f540d0cd462d4a6b6f9bed694a04306202fa3fe796a42fa0ee2",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-mac-x64.zip",
+          "bytes": 154657964,
+          "sha256": "63c8d6cf85d7c452a4715dc6f74e696d2d96cad02aab7ab33806a8bf9e0d066b",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-mac-x64-patch-from-0.1.6.zip",
-            "bytes": 129262,
-            "sha256": "f8a805c1ad33de78f83f0f10ca26ae4d22abc99d05d75b11a45c42f73f7e8224",
-            "from": "0.1.6"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-mac-x64-patch-from-0.1.7.zip",
+            "bytes": 129385,
+            "sha256": "dbcb84403a0d994e3c149e349b06fa355ac83508c365c8ab8e0e84ec70d65d38",
+            "from": "0.1.7"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-win-x64.zip",
-          "bytes": 181826645,
-          "sha256": "8aaad80dfc92976d8591ff1bd540d1616926deab62c7fa5a71b69ed9b2d17251",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-win-x64.zip",
+          "bytes": 181826754,
+          "sha256": "381a5e94fb29a41ce7716218d258c23d094858ae373255c0ced5011d06ffbff2",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.7-4dd7b7a/yukla-0.1.7-win-x64-patch-from-0.1.6.zip",
-            "bytes": 123940,
-            "sha256": "939efd4569ae85a04fb1ef998fc15f211981a7fb4c3e3757d373ef07f35b339a",
-            "from": "0.1.6"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.1.8-432789c/yukla-0.1.8-win-x64-patch-from-0.1.7.zip",
+            "bytes": 124070,
+            "sha256": "f28fe7b1c8eae182b9e9f610e4aad8cd8704341bac031434fed99fd3b9835c1d",
+            "from": "0.1.7"
           }
         }
       }
