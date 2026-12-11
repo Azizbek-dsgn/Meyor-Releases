@@ -10,9 +10,6 @@ on:
         required: true
 permissions:
   contents: read
-concurrency:
-  group: product-release
-  cancel-in-progress: false
 env:
   UZSCRIBE_VERSION: ${{ inputs.version }}
   INPUT_SHA256: ${{ inputs.input_sha256 }}
@@ -98,6 +95,10 @@ jobs:
           if-no-files-found: error
           path: ${{ runner.temp }}/product-release/*
   publish:
+    # Builds run in parallel; only writing catalog.json waits its turn (one writer at a time).
+    concurrency:
+      group: catalog-publish
+      cancel-in-progress: false
     needs: build
     runs-on: ubuntu-latest
     permissions:
