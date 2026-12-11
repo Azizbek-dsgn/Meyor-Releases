@@ -2,7 +2,9 @@
 
 Meyor 0.5.0+ installs these without a code change. Requires all three platforms.
 """
-import base64, hashlib, json, os, pathlib, re, subprocess
+import base64, hashlib, json, os, pathlib, re, subprocess, sys, urllib.request
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from product_patch import make_patch
 ROOT = pathlib.Path('downloads')
 REPO = 'Azizbek-dsgn/Meyor-Releases'
 PRODUCT, VERSION = os.environ['PRODUCT'], os.environ['PRODUCT_VERSION']
@@ -51,6 +53,38 @@ def check_meta(m):
 check_meta(meta)
 
 tag = f'{PRODUCT}-v{VERSION}-{REVISION[:7]}'
+old = api(f'repos/{REPO}/contents/catalog.json')
+catalog = json.loads(base64.b64decode(old['content']))
+previous = (catalog.get('products') or {}).get(PRODUCT) if PRODUCT != 'tempo' else None
+PATCHES = pathlib.Path('patches'); PATCHES.mkdir(exist_ok=True)
+
+def build_patch(platform, package):
+    """Delta from the version in the catalog now; best-effort: any problem means no patch (full package only)."""
+    try:
+        prev = (previous or {}).get('assets', {}).get(platform)
+        prev_version = (previous or {}).get('version')
+        if not prev or not prev_version or prev_version == VERSION or not prev['url'].endswith('.zip') or package.suffix.lower() != '.zip':
+            return None
+        base = PATCHES / f'base-{platform}.zip'
+        with urllib.request.urlopen(prev['url'], timeout=600) as r, open(base, 'wb') as f:
+            while chunk := r.read(1 << 20):
+                f.write(chunk)
+        if hashlib.sha256(base.read_bytes()).hexdigest() != prev['sha256']:
+            raise RuntimeError('oldingi paket xeshi mos emas')
+        out = PATCHES / f'{PRODUCT}-{VERSION}-{platform}-patch-from-{prev_version}.zip'
+        st = make_patch(base, package, out, old_version=prev_version, new_version=VERSION,
+                        win_exe=(meta.get('win') or {}).get('exe') if platform.startswith('win') else None)
+        base.unlink()
+        if not st:
+            return None
+        print(f"{platform}: patch {prev_version} -> {VERSION}: {st['bytes']} bayt, {st['changed']} fayl o‘zgargan")
+        data = out.read_bytes()
+        return out, {'url': f'https://github.com/{REPO}/releases/download/{tag}/{out.name}', 'bytes': len(data),
+                     'sha256': hashlib.sha256(data).hexdigest(), 'from': prev_version}
+    except Exception as e:  # noqa: BLE001 - a patch is optional
+        print(f'{platform}: patch yasalmadi ({e}); faqat to‘liq paket.')
+        return None
+
 assets, files = {}, []
 for platform, allowed in EXT.items():
     found = [f for f in (ROOT / platform).iterdir() if f.name.startswith(f'{PRODUCT}-{VERSION}-{platform}') and f.suffix.lower() in allowed]
@@ -60,9 +94,10 @@ for platform, allowed in EXT.items():
     assets[platform] = {'url': f'https://github.com/{REPO}/releases/download/{tag}/{found[0].name}',
                         'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}
     files.append(str(found[0]))
-
-old = api(f'repos/{REPO}/contents/catalog.json')
-catalog = json.loads(base64.b64decode(old['content']))
+    patch = build_patch(platform, found[0])
+    if patch:
+        files.append(str(patch[0]))
+        assets[platform]['patch'] = patch[1]
 existing = json.loads(gh('release', 'list', '--repo', REPO, '--limit', '100', '--json', 'tagName'))
 if tag not in [r['tagName'] for r in existing]:
     gh('release', 'create', tag, '--repo', REPO, '--draft', '--title', f"{meta['name']} {VERSION}",
@@ -70,7 +105,7 @@ if tag not in [r['tagName'] for r in existing]:
     gh('release', 'upload', tag, '--repo', REPO, *files)
 release_id = json.loads(gh('release', 'view', tag, '--repo', REPO, '--json', 'databaseId'))['databaseId']
 published = {a['name']: a for a in api(f'repos/{REPO}/releases/{release_id}')['assets']}
-for asset in assets.values():
+for asset in [a for x in assets.values() for a in (x, x.get('patch')) if a]:
     info = published[pathlib.PurePosixPath(asset['url']).name]
     if info['size'] != asset['bytes'] or info.get('digest') != 'sha256:' + asset['sha256']:
         raise RuntimeError('Release asset integrity mismatch')
