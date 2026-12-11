@@ -14,9 +14,6 @@ on:
         required: true
 permissions:
   contents: read
-concurrency:
-  group: product-release
-  cancel-in-progress: false
 env:
   PRODUCT: meyor
   PRODUCT_VERSION: ${{ inputs.version }}
@@ -130,6 +127,10 @@ jobs:
             ${{ runner.temp }}/Meyor-smoke-results/*.json
             ${{ runner.temp }}/Meyor-smoke-results/*.png
   publish:
+    # Builds run in parallel; only writing catalog.json waits its turn (one writer at a time).
+    concurrency:
+      group: catalog-publish
+      cancel-in-progress: false
     needs: build
     if: inputs.platform == 'all'
     runs-on: ubuntu-latest
