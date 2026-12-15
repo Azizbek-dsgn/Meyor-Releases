@@ -112,3 +112,6 @@ footer:not(.foot){border-top:1px solid var(--line);padding:24px 0 40px;color:var
 .quiz{margin:56px auto}.quiz h2{margin-bottom:6px}.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.chip-btn{font:inherit;font-size:15px;padding:10px 16px;border-radius:999px;border:1px solid var(--line,#2b2b33);background:transparent;color:inherit;cursor:pointer}.chip-btn.on{background:#fff;color:#000;border-color:#fff}#quiz-result .card{text-decoration:none;color:inherit}
 .quiz{max-width:880px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 28px 14px;text-align:center}.quiz .chip-row{justify-content:center}.quiz .hint{margin-top:14px}#quiz-result{text-align:left;margin:6px 0 16px}#quiz-get{margin:0 0 18px}
 @media(max-width:600px){.quiz{padding:20px 16px 8px;border-radius:18px;margin:32px 16px}}
+.how{margin-top:56px;text-align:center}.how h2{margin:0 0 20px}
+.video-frame{margin:0 auto;max-width:960px}.video-frame video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000}
+@media(max-width:600px){.how{margin-top:36px}}

@@ -97,14 +97,14 @@ def home(lang):
 
 QUIZ = {
     "uz": {"title": "Qaysi biri menga kerak?", "q1": "Qayerda montaj qilasiz?", "q2": "Yana nima kerak?", "a1": ["Premiere Pro yoki After Effects", "DaVinci Resolve", "Montaj dasturisiz — oddiy ilova"],
-           "a2": ["Gapirib yozish, uchrashuv matni", "Montaj vaqtini o‘lchash", "Boshqa hech narsa"], "result": "Sizga:", "get": "Hustler’ni yuklab olish — hammasi bitta tugmada",
-           "why": {"swible": "Premiere va After Effects ichida AI montaj, subtitr va 66 animatsiya", "resolve": "DaVinci’da o‘zbekcha subtitr va animatsiya (Swible for DaVinci)", "lab": "Adobe’siz: subtitr, reels va dublyaj bitta oynada", "voxly": "Gapiring — matn yoziladi; video va uchrashuvlardan matn", "tempass": "Montajga ketgan vaqtni o‘zi o‘lchaydi"}},
+           "a2": ["Gapirib yozish, uchrashuv matni", "Montaj vaqtini o‘lchash", "Jamoa va mijoz bilan ishlash", "Videolarni yuklab olish", "Boshqa hech narsa"], "result": "Sizga:", "get": "Hustler’ni yuklab olish — hammasi bitta tugmada",
+           "why": {"swible": "Premiere va After Effects ichida AI montaj, subtitr va 66 animatsiya", "resolve": "DaVinci’da o‘zbekcha subtitr va animatsiya (Swible for DaVinci)", "lab": "Adobe’siz: subtitr, reels va dublyaj bitta oynada", "voxly": "Gapiring — matn yoziladi; video va uchrashuvlardan matn", "tempass": "Montajga ketgan vaqtni o‘zi o‘lchaydi", "crewly": "Topshiriqlar, hisobot va mijozga kirishsiz ko‘rib chiqish havolasi", "downloader": "YouTube, Instagram, TikTok’dan kerakli sifatda yuklash"}},
     "ru": {"title": "Что мне подходит?", "q1": "Где вы монтируете?", "q2": "Что ещё нужно?", "a1": ["Premiere Pro или After Effects", "DaVinci Resolve", "Без монтажной программы — простое приложение"],
-           "a2": ["Печать голосом, текст встреч", "Учёт времени монтажа", "Больше ничего"], "result": "Вам подойдут:", "get": "Скачать Hustler — всё одной кнопкой",
-           "why": {"swible": "AI-монтаж, субтитры и 66 анимаций в Premiere и After Effects", "resolve": "Узбекские субтитры и анимация в DaVinci (Swible for DaVinci)", "lab": "Без Adobe: субтитры, reels и дубляж в одном окне", "voxly": "Говорите — текст печатается; текст из видео и встреч", "tempass": "Сам считает время на монтаж"}},
+           "a2": ["Печать голосом, текст встреч", "Учёт времени монтажа", "Работа с командой и клиентом", "Скачивание видео", "Больше ничего"], "result": "Вам подойдут:", "get": "Скачать Hustler — всё одной кнопкой",
+           "why": {"swible": "AI-монтаж, субтитры и 66 анимаций в Premiere и After Effects", "resolve": "Узбекские субтитры и анимация в DaVinci (Swible for DaVinci)", "lab": "Без Adobe: субтитры, reels и дубляж в одном окне", "voxly": "Говорите — текст печатается; текст из видео и встреч", "tempass": "Сам считает время на монтаж", "crewly": "Задачи, отчёт и ссылка для клиента без входа", "downloader": "Скачивание с YouTube, Instagram, TikTok в нужном качестве"}},
     "en": {"title": "Which one do I need?", "q1": "Where do you edit?", "q2": "What else do you need?", "a1": ["Premiere Pro or After Effects", "DaVinci Resolve", "No editing app — a simple app"],
-           "a2": ["Typing by voice, meeting notes", "Tracking editing time", "Nothing else"], "result": "For you:", "get": "Download Hustler — everything in one click",
-           "why": {"swible": "AI editing, subtitles and 66 animations inside Premiere and After Effects", "resolve": "Uzbek subtitles and animation in DaVinci (Swible for DaVinci)", "lab": "No Adobe: subtitles, reels and dubbing in one window", "voxly": "Speak and it types; text from videos and meetings", "tempass": "Tracks your editing time by itself"}},
+           "a2": ["Typing by voice, meeting notes", "Tracking editing time", "Working with a team and clients", "Downloading videos", "Nothing else"], "result": "For you:", "get": "Download Hustler — everything in one click",
+           "why": {"swible": "AI editing, subtitles and 66 animations inside Premiere and After Effects", "resolve": "Uzbek subtitles and animation in DaVinci (Swible for DaVinci)", "lab": "No Adobe: subtitles, reels and dubbing in one window", "voxly": "Speak and it types; text from videos and meetings", "tempass": "Tracks your editing time by itself", "crewly": "Tasks, reports and a no-login review link for clients", "downloader": "Download from YouTube, Instagram, TikTok in the quality you pick"}},
 }
 
 
@@ -112,7 +112,7 @@ def quiz(lang):
     q, up = QUIZ[lang], prefix(lang)
     b1 = "".join(f'<button type="button" class="chip-btn" data-q1="{i}">{escape(a)}</button>' for i, a in enumerate(q["a1"]))
     b2 = "".join(f'<button type="button" class="chip-btn" data-q2="{i}">{escape(a)}</button>' for i, a in enumerate(q["a2"]))
-    links = {"swible": ("Swible", "swible.html"), "resolve": ("Swible for DaVinci", "swible.html"), "lab": ("Swible Lab", "swible-lab.html"), "voxly": ("Voxly", "voxly.html"), "tempass": ("Tempass", "tempass.html")}
+    links = {"swible": ("Swible", "swible.html"), "resolve": ("Swible for DaVinci", "swible.html"), "lab": ("Swible Lab", "swible-lab.html"), "voxly": ("Voxly", "voxly.html"), "tempass": ("Tempass", "tempass.html"), "crewly": ("Crewly", "crewly-app.html"), "downloader": ("Downloader", "downloader.html")}
     data = json.dumps({k: [v[0], v[1], q["why"][k]] for k, v in links.items()}, ensure_ascii=False)
     return f"""<section class="wrap quiz" id="quiz"><h2>{escape(q['title'])}</h2>
 <p class="hint">{escape(q['q1'])}</p><div class="chip-row">{b1}</div>
@@ -120,18 +120,24 @@ def quiz(lang):
 <div id="quiz-result" class="cards" hidden></div>
 <p id="quiz-get" hidden><a class="dl-main" href="{up}install.html"><b>{escape(q['get'])}</b></a></p></section>
 <script>(function(){{var D={data},a=null,b=[];
-function pick(attr,v,multi){{document.querySelectorAll('[data-'+attr+']').forEach(function(x){{if(!multi||v==='2')x.classList.toggle('on',x.dataset[attr]===v);}});}}
-function draw(){{if(a===null)return;var keys=[['swible','resolve','lab'][+a]];b.forEach(function(x){{if(x==='0')keys.push('voxly');if(x==='1')keys.push('tempass');}});
+function pick(attr,v,multi){{document.querySelectorAll('[data-'+attr+']').forEach(function(x){{if(!multi||v==='4')x.classList.toggle('on',x.dataset[attr]===v);}});}}
+function draw(){{if(a===null)return;var keys=[['swible','resolve','lab'][+a]];b.forEach(function(x){{if(x==='0')keys.push('voxly');if(x==='1')keys.push('tempass');if(x==='2')keys.push('crewly');if(x==='3')keys.push('downloader');}});
 var box=document.getElementById('quiz-result');box.textContent='';keys.forEach(function(k){{var c=document.createElement('a');c.className='card';c.href=D[k][1];var t=document.createElement('b');t.textContent=D[k][0];var p=document.createElement('p');p.textContent=D[k][2];c.appendChild(t);c.appendChild(p);box.appendChild(c);}});
 box.hidden=false;document.getElementById('quiz-get').hidden=false;}}
 document.querySelectorAll('[data-q1]').forEach(function(x){{x.onclick=function(){{a=x.dataset.q1;pick('q1',a);draw();}};}});
-document.querySelectorAll('[data-q2]').forEach(function(x){{x.onclick=function(){{var v=x.dataset.q2;if(v==='2'){{b=[];}}else{{var i=b.indexOf(v);if(i<0)b.push(v);else b.splice(i,1);}}
-document.querySelectorAll('[data-q2]').forEach(function(y){{y.classList.toggle('on',v==='2'?y.dataset.q2==='2':b.indexOf(y.dataset.q2)>=0);}});draw();}};}});}})();</script>"""
+document.querySelectorAll('[data-q2]').forEach(function(x){{x.onclick=function(){{var v=x.dataset.q2;if(v==='4'){{b=[];}}else{{var i=b.indexOf(v);if(i<0)b.push(v);else b.splice(i,1);}}
+document.querySelectorAll('[data-q2]').forEach(function(y){{y.classList.toggle('on',v==='4'?y.dataset.q2==='4':b.indexOf(y.dataset.q2)>=0);}});draw();}};}});}})();</script>"""
 
 
 def product_page(lang, p):
     t, up = UI[lang], prefix(lang)
     cards = "".join(f"<div class=\"card\"><b>{escape(a)}</b><p>{escape(b)}</p></div>" for a, b in p["features"][lang])
+    how = ""
+    if p.get("video"):
+        v = p["video"]
+        how = (f'<section class="wrap how"><h2>{escape(t["how"])}</h2><figure class="frame video-frame">'
+               f'<video src="{up}videos/{v}.mp4" poster="{up}videos/{v}-poster.jpg" controls playsinline preload="none" '
+               f'aria-label="{escape(p["name"][lang])} — {escape(t["how"])}"></video></figure></section>')
     body = f"""<section class="hero product-hero"><div class="wrap">
   <a class="back" href="index.html">{t['back']}</a>
   <div class="tag big"><img src="{up}{p['logo']}" alt=""><span>{escape(p['kind'][lang])}</span></div>
@@ -139,7 +145,7 @@ def product_page(lang, p):
   <p class="hint">{escape(t['install_with'])}</p>{downloads(lang)}
   <figure class="frame{' tall-shot' if p.get('tall') else ''}"><img src="{up}shots/{p['shot']}" alt="{escape(p['name'][lang])}"></figure>
 </div></section>
-<section class="wrap cards">{cards}</section>"""
+{how}<section class="wrap cards">{cards}</section>"""
     return layout(lang, f"{p['name'][lang]} — {p['kind'][lang]}", body, p["page"], p["pitch"][lang])
 
 
