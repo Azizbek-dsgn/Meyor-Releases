@@ -23,24 +23,24 @@
     }
   },
   "uzscribe": {
-    "version": "1.8.2",
-    "revision": "f4389bff52bbbc67672cd29ed764504218d41a14",
+    "version": "1.9.0",
+    "revision": "bdbd575b5382d9bb0b3465b5ad96f3840c30a466",
     "channel": "beta",
     "assets": {
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-win-x64.zip",
-        "bytes": 11866516,
-        "sha256": "d2a54807775c9043ccfaf0839e3965170cbbf72378c11948b6f8859136fb0077"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-win-x64.zip",
+        "bytes": 11906719,
+        "sha256": "59ec111247047d0e1bf2e8dff8c932d13bb707ee1c7976d6b9c39f4f0b5551dc"
       },
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-mac-arm64.zip",
-        "bytes": 15626362,
-        "sha256": "a5e128af74b8ca81670913501c8a3decc22bfca8df0b0a3354e67446fbda9013"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-mac-arm64.zip",
+        "bytes": 15719718,
+        "sha256": "a3fc9c90dee37247175b151f6de7add238db47523c8ebf6fa1c3764fa9e9479b"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-mac-x64.zip",
-        "bytes": 15626362,
-        "sha256": "e57c56cadea9480d276f2402a537a0dfcc78872a9a43d19f69d1b6c2f7160ad2"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-mac-x64.zip",
+        "bytes": 15719729,
+        "sha256": "8865758f7c32243e7c13eed5006118a27e28c78fe3ced519f30e71f2355d9cea"
       }
     }
   },
@@ -86,24 +86,24 @@
     }
   },
   "uzscribeDesktop": {
-    "version": "1.8.2",
-    "revision": "f4389bff52bbbc67672cd29ed764504218d41a14",
+    "version": "1.9.0",
+    "revision": "bdbd575b5382d9bb0b3465b5ad96f3840c30a466",
     "channel": "beta",
     "assets": {
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-win-x64.zip",
-        "bytes": 11866516,
-        "sha256": "d2a54807775c9043ccfaf0839e3965170cbbf72378c11948b6f8859136fb0077"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-win-x64.zip",
+        "bytes": 11906719,
+        "sha256": "59ec111247047d0e1bf2e8dff8c932d13bb707ee1c7976d6b9c39f4f0b5551dc"
       },
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-mac-arm64.zip",
-        "bytes": 15626362,
-        "sha256": "a5e128af74b8ca81670913501c8a3decc22bfca8df0b0a3354e67446fbda9013"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-mac-arm64.zip",
+        "bytes": 15719718,
+        "sha256": "a3fc9c90dee37247175b151f6de7add238db47523c8ebf6fa1c3764fa9e9479b"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.8.2-f4389bf/UzScribe-1.8.2-mac-x64.zip",
-        "bytes": 15626362,
-        "sha256": "e57c56cadea9480d276f2402a537a0dfcc78872a9a43d19f69d1b6c2f7160ad2"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.0-bdbd575/UzScribe-1.9.0-mac-x64.zip",
+        "bytes": 15719729,
+        "sha256": "8865758f7c32243e7c13eed5006118a27e28c78fe3ced519f30e71f2355d9cea"
       }
     },
     "desktop": true
@@ -111,8 +111,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -148,8 +148,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -202,7 +202,7 @@
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
