@@ -161,41 +161,41 @@
       "win": {
         "exe": "montaj-hub.exe"
       },
-      "version": "0.7.0",
-      "revision": "2ffb2ea05830e060e04ecb5134de87c1b1d18c1a",
+      "version": "0.7.1",
+      "revision": "867a1cc55af012919171836c9ea88f8f559dc624",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-mac-arm64.zip",
-          "bytes": 147130106,
-          "sha256": "f5318eedb7c14253e3d00141ecc5d7bbf94851b6fc42c798990cd2fd3e08ef8a",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-arm64.zip",
+          "bytes": 147130405,
+          "sha256": "2f40824ec1a91e2e2f2683636484f00b807e229c3726abcce4abe8541e3e9bb2",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-mac-arm64-patch-from-0.6.2.zip",
-            "bytes": 2608830,
-            "sha256": "4d83ae81dca4cce7dc04986dd8cdb1a53c73b90dab9c3f0e740105d38863dbf1",
-            "from": "0.6.2"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-arm64-patch-from-0.7.0.zip",
+            "bytes": 2609146,
+            "sha256": "c770866327411ef413f515e72abb23a03edbd86707835ee28e2ac4669a19b6fd",
+            "from": "0.7.0"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-mac-x64.zip",
-          "bytes": 156936884,
-          "sha256": "bde7ee9bb4a715d2e8356d60f5d1e234be07fc7dc24fc2ce5d4ef2d6bdae2bfa",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-x64.zip",
+          "bytes": 156937087,
+          "sha256": "a72385b1578d07af865284feabd2353f36ad82bc6294db1da1b2342482a62860",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-mac-x64-patch-from-0.6.2.zip",
-            "bytes": 2609359,
-            "sha256": "5cbda4d9a13ea44c1c9bd5d7449916154f1e7c5949cb12305568e969195fdac4",
-            "from": "0.6.2"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-x64-patch-from-0.7.0.zip",
+            "bytes": 2609658,
+            "sha256": "44f0a1ce217f21dc6c58b83403c9a6a1823ce35171b0b17a8e1b7a5f410cfd9f",
+            "from": "0.7.0"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-win-x64.zip",
-          "bytes": 184173901,
-          "sha256": "4bd44aa4dc75162216a666e936b4a2a841e42b77d4c692ac15497e0a7aefcbb0",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-win-x64.zip",
+          "bytes": 184174101,
+          "sha256": "711ec3e3b9da37bce3b09f2047f751f0671d09a92f48a0b9192320487d81a8c2",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.0-2ffb2ea/montaj-hub-0.7.0-win-x64-patch-from-0.6.2.zip",
-            "bytes": 2604137,
-            "sha256": "543d4b32bafa860e45139348453f4a98fcb212ba904ff2aa483d0393ab54e153",
-            "from": "0.6.2"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-win-x64-patch-from-0.7.0.zip",
+            "bytes": 2604419,
+            "sha256": "126cb79fd4efb83389cedb8442b9beae372ccf03efd429749bcb9165375e82b9",
+            "from": "0.7.0"
           }
         }
       }
