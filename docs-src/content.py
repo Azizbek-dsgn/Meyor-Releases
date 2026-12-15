@@ -183,7 +183,7 @@ PRODUCTS = [
 ]
 
 NEWS = {
- "uz": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.19 · Swible 1.9", "Hustler’da yangi «Fayllar» bo‘limi; Swible’da AI uchun Reels retsepti. Crewly: ish va to‘lov hisoboti, chop etilgan video statistikasi, mijoz uchun kirishsiz ko‘rib chiqish havolasi, Hustler akkaunti bilan kirish. Downloader yuklagan fayllarni «Fayllar»ga qo‘shadi."),
+ "uz": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.20 · Swible 1.9", "Hustler’da yangi «Fayllar» bo‘limi; Swible’da AI uchun Reels retsepti. Crewly: ish va to‘lov hisoboti, chop etilgan video statistikasi, mijoz uchun kirishsiz ko‘rib chiqish havolasi, Hustler akkaunti bilan kirish. Downloader yuklagan fayllarni «Fayllar»ga qo‘shadi."),
         ("Swible 1.6.6", "Swible endi uchta panel, bitta o‘rnatish: Swible (subtitr va ✦ AI), Swible Montaj (podcast, reels) va Swible Vositalar (5 ta kundalik vosita). Premiere’da Window → Extensions. LUT, thumbnail, mijoz sahifasi va arxiv — ✦ AI orqali."),
         ("Hustler 0.9.6 · Swible 1.6.5", "Soddaroq: Hustler’da AI yordamchi alohida bo‘limda, ilovalar ixcham ro‘yxatda, modellar “Qo‘shimcha”da. Swible’da vositalar birma-bir ochiladigan ro‘yxat, animatsiya sozlamalari yig‘iladi. Saytda faqat sizning tizimingiz buyrug‘i."),
         ("Swible 1.6.4", "AI kesishdan oldin rejani ko‘rsatadi — keraksiz bandni olib tashlaysiz. Swible Lab’da 66 animatsiya va o‘zbekcha ovozli dublyaj (Meta MMS). DaVinci’da animatsiyali subtitr (V2) va ovozni tozalash."),
@@ -218,7 +218,7 @@ NEWS = {
         ("Voxly 0.2.0", "Ovozli buyruqlar, shaxsiy lug‘at, ruscha va inglizcha tarjima."),
         ("Hustler 0.7.6", "O‘zini o‘zi yangilaydi — installer oynasisiz, qayta ochiladi."),
         ("Swible 1.1.0", "Avto montaj, sizning skill’laringiz, After Effects va Premiere’da motion, Gemini modellari.")],
- "ru": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.19 · Swible 1.9", "В Hustler новый раздел «Файлы»; в Swible — рецепт Reels для AI. Crewly: отчёт по работе и оплате, статистика опубликованных видео, ссылка для клиента без входа, вход через аккаунт Hustler. Downloader добавляет скачанные файлы в «Файлы»."),
+ "ru": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.20 · Swible 1.9", "В Hustler новый раздел «Файлы»; в Swible — рецепт Reels для AI. Crewly: отчёт по работе и оплате, статистика опубликованных видео, ссылка для клиента без входа, вход через аккаунт Hustler. Downloader добавляет скачанные файлы в «Файлы»."),
         ("Swible 1.6.6", "Swible теперь три панели, одна установка: Swible (субтитры и ✦ AI), Swible Montaj (подкаст, reels) и Swible Vositalar (5 повседневных инструментов). В Premiere: Window → Extensions. LUT, обложки, страница для клиента и архив — через ✦ AI."),
         ("Hustler 0.9.6 · Swible 1.6.5", "Проще: в Hustler AI-помощник в своём разделе, приложения — компактным списком, модели — в «Дополнительно». В Swible инструменты открываются по одному, тонкие настройки анимации свёрнуты. На сайте — только команда для вашей системы."),
         ("Swible 1.6.4", "AI показывает план склеек до монтажа — лишнее снимаете галочкой. В Swible Lab — 66 анимаций и узбекский дубляж голосом (Meta MMS). В DaVinci — анимированные субтитры (V2) и очистка звука."),
@@ -253,7 +253,7 @@ NEWS = {
         ("Voxly 0.2.0", "Голосовые команды, личный словарь, перевод на русский и английский."),
         ("Hustler 0.7.6", "Обновляется сам — без окна установщика, перезапускается."),
         ("Swible 1.1.0", "Автомонтаж, ваши скиллы, моушн в After Effects и Premiere, модели Gemini.")],
- "en": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.19 · Swible 1.9", "Hustler gets a new “Files” section; Swible gets a Reels recipe for the AI. Crewly: work and payment report, published video stats, a no-login client review link, sign in with Hustler. Downloader adds what it saves to Files."),
+ "en": [("Crewly 0.8 · Downloader 0.5 · Hustler 0.9.20 · Swible 1.9", "Hustler gets a new “Files” section; Swible gets a Reels recipe for the AI. Crewly: work and payment report, published video stats, a no-login client review link, sign in with Hustler. Downloader adds what it saves to Files."),
         ("Swible 1.6.6", "Swible is now three panels from one install: Swible (subtitles and ✦ AI), Swible Montaj (podcast, reels) and Swible Vositalar (five everyday tools). In Premiere: Window → Extensions. LUTs, thumbnails, client review and archive — ask ✦ AI."),
         ("Hustler 0.9.6 · Swible 1.6.5", "Simpler: Hustler gives the AI assistant its own page, a compact app list and models under Add-ons. Swible’s tools open one at a time and animation fine-tuning folds away. The site shows only your system’s command."),
         ("Swible 1.6.4", "The AI shows its cut plan before cutting — untick what to keep. Swible Lab gets the 66 animations and an Uzbek dubbing voice (Meta MMS). DaVinci gets animated subtitles (V2) and voice clean-up."),
