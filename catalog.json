@@ -111,8 +111,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -148,8 +148,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -161,48 +161,48 @@
       "win": {
         "exe": "montaj-hub.exe"
       },
-      "version": "0.7.1",
-      "revision": "867a1cc55af012919171836c9ea88f8f559dc624",
+      "version": "0.8.0",
+      "revision": "2ee1fcbe8202fd97cdf6a842ebc14d2c29c9682e",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-arm64.zip",
-          "bytes": 147130405,
-          "sha256": "2f40824ec1a91e2e2f2683636484f00b807e229c3726abcce4abe8541e3e9bb2",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-mac-arm64.zip",
+          "bytes": 147153043,
+          "sha256": "c3c30c0ff0179df2ceb66b1dc0d5fc6fee4d4005edd50f9110ce35502dd541eb",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-arm64-patch-from-0.7.0.zip",
-            "bytes": 2609146,
-            "sha256": "c770866327411ef413f515e72abb23a03edbd86707835ee28e2ac4669a19b6fd",
-            "from": "0.7.0"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-mac-arm64-patch-from-0.7.1.zip",
+            "bytes": 2632968,
+            "sha256": "ce115a3cd61827a5e39fc51bc0a0092212d2f5ed7b63a5512417113de5a8cfc9",
+            "from": "0.7.1"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-x64.zip",
-          "bytes": 156937087,
-          "sha256": "a72385b1578d07af865284feabd2353f36ad82bc6294db1da1b2342482a62860",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-mac-x64.zip",
+          "bytes": 156960223,
+          "sha256": "64c4d87a2d9227b4fc3fa06359989ece4c0952b0eb83cd3a9687370e6028ef7a",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-mac-x64-patch-from-0.7.0.zip",
-            "bytes": 2609658,
-            "sha256": "44f0a1ce217f21dc6c58b83403c9a6a1823ce35171b0b17a8e1b7a5f410cfd9f",
-            "from": "0.7.0"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-mac-x64-patch-from-0.7.1.zip",
+            "bytes": 2633560,
+            "sha256": "68ade152575a6c701e8ebe26fef22b4172f0f79679d2595f75dc3c378c34a380",
+            "from": "0.7.1"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-win-x64.zip",
-          "bytes": 184174101,
-          "sha256": "711ec3e3b9da37bce3b09f2047f751f0671d09a92f48a0b9192320487d81a8c2",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-win-x64.zip",
+          "bytes": 184197231,
+          "sha256": "9afb218f2c3fbf9744c27b7010f2979a0e384b53878a5b632507902195cca0ac",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.7.1-867a1cc/montaj-hub-0.7.1-win-x64-patch-from-0.7.0.zip",
-            "bytes": 2604419,
-            "sha256": "126cb79fd4efb83389cedb8442b9beae372ccf03efd429749bcb9165375e82b9",
-            "from": "0.7.0"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/montaj-hub-v0.8.0-2ee1fcb/montaj-hub-0.8.0-win-x64-patch-from-0.7.1.zip",
+            "bytes": 2628347,
+            "sha256": "56bb317a45e2932e0df9b9287f849ae57fe7b1e108e445b118a21d912fca4d90",
+            "from": "0.7.1"
           }
         }
       }
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
