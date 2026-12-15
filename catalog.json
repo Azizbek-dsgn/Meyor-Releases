@@ -215,41 +215,41 @@
       "win": {
         "exe": "downloader.exe"
       },
-      "version": "0.2.0",
-      "revision": "122dbc2eb4c18549437d2c34fbfcca3f29e0e150",
+      "version": "0.3.0",
+      "revision": "196a66babf06b22a295d3661cb9b30cb7d1bc210",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-mac-arm64.zip",
-          "bytes": 144857889,
-          "sha256": "d5f926fc6154e8db9cb0ddcf63fad013fde049ac800b8132ba15a91601832082",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-mac-arm64.zip",
+          "bytes": 144864468,
+          "sha256": "db8c778b19092c946ef7a30c228733d931390d6aaa380b2bcdd85fe57e1f07f8",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-mac-arm64-patch-from-0.1.9.zip",
-            "bytes": 134796,
-            "sha256": "055bf1fae46a40039bed8229a1b137908206831789e4e8384a0b8277d9602909",
-            "from": "0.1.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-mac-arm64-patch-from-0.2.0.zip",
+            "bytes": 141725,
+            "sha256": "1e694fb8ce43583426fa4d5aef2d07cfa979140582d378c501b612c6581e235c",
+            "from": "0.2.0"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-mac-x64.zip",
-          "bytes": 154663449,
-          "sha256": "576340d366452b52be7b402930ffaf8a8125d9558e2fcd720e4eb6dc1c24276d",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-mac-x64.zip",
+          "bytes": 154670049,
+          "sha256": "5cde05d7702a903cfdf2c27ad08c0d576748dd19da7a11462e2ba0932f9c2ae2",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-mac-x64-patch-from-0.1.9.zip",
-            "bytes": 135116,
-            "sha256": "0a9fdcbbd91c325c52afe9b68abb94cb6c290beebd1290dd20ab491895075126",
-            "from": "0.1.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-mac-x64-patch-from-0.2.0.zip",
+            "bytes": 142050,
+            "sha256": "d27da4867feab9e7d295dc3010243e8919fc8304bd3540fddaeb0510141e6edc",
+            "from": "0.2.0"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-win-x64.zip",
-          "bytes": 181832226,
-          "sha256": "6de09ec227c961fed7d38faf29fc200344c37b9b61bb4e9fd4c62fc8a94f5eb9",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-win-x64.zip",
+          "bytes": 181838855,
+          "sha256": "c779ae10a6d661e72013ecabf1f8e95fccc2ec834f7a26e58acf070649c4eeda",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.2.0-122dbc2/yukla-0.2.0-win-x64-patch-from-0.1.9.zip",
-            "bytes": 129805,
-            "sha256": "8cbb764de41a67afabb273f454afcb0156ac6715eeaf045e3e4b2ca23bb107d0",
-            "from": "0.1.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.3.0-196a66b/yukla-0.3.0-win-x64-patch-from-0.2.0.zip",
+            "bytes": 136737,
+            "sha256": "92575bae3f8c4e52e56efaa3fb4e276041147ac4a8d8f823229536a030d05670",
+            "from": "0.2.0"
           }
         }
       }
