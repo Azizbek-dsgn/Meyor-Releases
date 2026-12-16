@@ -35,17 +35,21 @@
           "value": "no-cache"
         }
       ]
+    },
+    {
+      "source": "/oauth.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
     }
   ],
   "redirects": [
     {
-      "source": "/oauth.html",
-      "destination": "https://azizbek-dsgn.github.io/Meyor-Releases/oauth.html",
-      "permanent": false
-    },
-    {
       "source": "/oauth",
-      "destination": "https://azizbek-dsgn.github.io/Meyor-Releases/oauth.html",
+      "destination": "/oauth.html",
       "permanent": false
     }
   ]
