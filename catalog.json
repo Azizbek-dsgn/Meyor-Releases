@@ -23,24 +23,24 @@
     }
   },
   "uzscribe": {
-    "version": "1.9.2",
-    "revision": "282a9dc74a87d29e6c328493820472d61ab68ff9",
+    "version": "1.9.3",
+    "revision": "b9dd48f3e3b08bccd3e20de577b29ed12437e76f",
     "channel": "beta",
     "assets": {
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-win-x64.zip",
-        "bytes": 11912110,
-        "sha256": "494836caae990169929a5f3af2fee520c61715919cba0344654666f938fc89c4"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-win-x64.zip",
+        "bytes": 11912143,
+        "sha256": "446aa41271bedf192adcd67ef7217389e5a11d48d2e449e1fd7580a82f3d9729"
       },
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-mac-arm64.zip",
-        "bytes": 15725105,
-        "sha256": "8182e60cbc664dc32f2f5b17d4e059b50d336077bc610ecedd7f4f3608bb9c52"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-mac-arm64.zip",
+        "bytes": 15725155,
+        "sha256": "e59b1e7b72cd55bbf337b4b8a0b35fd7fdd26f37088c9358b881eebe9c6d4141"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-mac-x64.zip",
-        "bytes": 15725088,
-        "sha256": "7ff111b9d24ef89a4b4e70c0795dce99ceb93c252022e91993866e32c5b46b69"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-mac-x64.zip",
+        "bytes": 15725114,
+        "sha256": "972cccfeba6bd56d8acdb73ec5c2479f37935bb9aca939c6b37b5336013679b2"
       }
     }
   },
@@ -86,24 +86,24 @@
     }
   },
   "uzscribeDesktop": {
-    "version": "1.9.2",
-    "revision": "282a9dc74a87d29e6c328493820472d61ab68ff9",
+    "version": "1.9.3",
+    "revision": "b9dd48f3e3b08bccd3e20de577b29ed12437e76f",
     "channel": "beta",
     "assets": {
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-win-x64.zip",
-        "bytes": 11912110,
-        "sha256": "494836caae990169929a5f3af2fee520c61715919cba0344654666f938fc89c4"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-win-x64.zip",
+        "bytes": 11912143,
+        "sha256": "446aa41271bedf192adcd67ef7217389e5a11d48d2e449e1fd7580a82f3d9729"
       },
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-mac-arm64.zip",
-        "bytes": 15725105,
-        "sha256": "8182e60cbc664dc32f2f5b17d4e059b50d336077bc610ecedd7f4f3608bb9c52"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-mac-arm64.zip",
+        "bytes": 15725155,
+        "sha256": "e59b1e7b72cd55bbf337b4b8a0b35fd7fdd26f37088c9358b881eebe9c6d4141"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.2-282a9dc/UzScribe-1.9.2-mac-x64.zip",
-        "bytes": 15725088,
-        "sha256": "7ff111b9d24ef89a4b4e70c0795dce99ceb93c252022e91993866e32c5b46b69"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzscribe-v1.9.3-b9dd48f/UzScribe-1.9.3-mac-x64.zip",
+        "bytes": 15725114,
+        "sha256": "972cccfeba6bd56d8acdb73ec5c2479f37935bb9aca939c6b37b5336013679b2"
       }
     },
     "desktop": true
