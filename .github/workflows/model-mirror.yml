@@ -1,0 +1,49 @@
+name: Model mirror
+# Copies the speech model Swible max and Voxly use (GigaAM Multilingual large CTC,
+# pinned revision) from Hugging Face into a release of this repo, so the apps can
+# download it from GitHub first. Files are checked against the same SHA-256 pins
+# the apps use; the 2.3 GB weights go up as two parts (GitHub's 2 GiB asset limit),
+# which the apps join in order.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  TAG: model-gigaam-multilingual-large-ctc-3905cd5
+  HF: https://huggingface.co/ai-sage/GigaAM-Multilingual/resolve/3905cd51c3ed4e88c8edf33f3302969ba480a327
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify
+        run: |
+          set -euo pipefail
+          mkdir model && cd model
+          for f in config.json modeling_gigaam.py pytorch_model.bin; do
+            curl -fsSL --retry 5 -o "$f" "$HF/$f"
+          done
+          cat > SHA256SUMS <<'EOF'
+          5ea1089c77b60e094352d7fb7bfb6580906b380c4dc7053edb4f7f0a1f59c172  config.json
+          6d02e640fbb5738ab11c030520a68654ef32f4ff363723db10534cf8b5d5c0e7  modeling_gigaam.py
+          c3fabefb50b41f08f4d7ad44e02c26c37d242882704cdcca2ebd98e45eff73d1  pytorch_model.bin
+          EOF
+          sed -i 's/^ *//' SHA256SUMS
+          sha256sum -c SHA256SUMS
+          test "$(stat -c %s pytorch_model.bin)" = 2341592643
+          split -b 1500000000 -d -a 1 pytorch_model.bin part
+          mv part0 pytorch_model.bin.part1 && mv part1 pytorch_model.bin.part2
+          cat pytorch_model.bin.part1 pytorch_model.bin.part2 | sha256sum | grep -q c3fabefb50b41f08f4d7ad44e02c26c37d242882704cdcca2ebd98e45eff73d1
+          rm pytorch_model.bin
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd model
+          if gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" -R "$GITHUB_REPOSITORY" --clobber config.json modeling_gigaam.py pytorch_model.bin.part1 pytorch_model.bin.part2
+          else
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --latest=false --title "Speech model: GigaAM Multilingual large CTC (3905cd5)" \
+              --notes "Unmodified copy of ai-sage/GigaAM-Multilingual at revision 3905cd51c3ed4e88c8edf33f3302969ba480a327 (MIT). Used by Swible max and Voxly. pytorch_model.bin = part1 + part2." \
+              config.json modeling_gigaam.py pytorch_model.bin.part1 pytorch_model.bin.part2
+          fi
