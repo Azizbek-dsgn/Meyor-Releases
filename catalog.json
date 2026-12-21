@@ -125,41 +125,41 @@
         "exe": "UzDictate.exe"
       },
       "data": "UzDictate",
-      "version": "0.3.10",
-      "revision": "6863445bd011560c27ea9cf3fac3494e99fc6d4a",
+      "version": "0.3.12",
+      "revision": "77c617903294ec4242327f356305ced0d6904d52",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-mac-arm64.zip",
-          "bytes": 42602133,
-          "sha256": "5cdea3608d6aabbdf906a24a72dd7a3557ddfb4d7607c3589dc5450f64b7d05c",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-mac-arm64.zip",
+          "bytes": 42718676,
+          "sha256": "dbbd9f7619045859c880a7f639e63441cca95d04a1d8dd1b7e58804a5fb06aa1",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-mac-arm64-patch-from-0.3.9.zip",
-            "bytes": 10460790,
-            "sha256": "a9553e617a18a0046766fdc6d2988677e2c266d2f43e4437d5b2d8dffed639a5",
-            "from": "0.3.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-mac-arm64-patch-from-0.3.10.zip",
+            "bytes": 10574556,
+            "sha256": "5b21ce2995b12ac21768dbd033fc3ae0fd38d7c4a13985303ddc49985a2b080e",
+            "from": "0.3.10"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-mac-x64.zip",
-          "bytes": 45939819,
-          "sha256": "a60c621320407576ec956fb06d687b26c12e14e3a3a0d120e6f228ab95808dd3",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-mac-x64.zip",
+          "bytes": 46056373,
+          "sha256": "f042f138d76c2a0c0f463e8df19534c6fe371fc84fd65fa59f50dfd63b4ee4b5",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-mac-x64-patch-from-0.3.9.zip",
-            "bytes": 10318624,
-            "sha256": "5425851975146d3148515244511c8d8734c4ac145c08cd4a9c2bb4ef98b9c2c7",
-            "from": "0.3.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-mac-x64-patch-from-0.3.10.zip",
+            "bytes": 10432404,
+            "sha256": "aa6c3c3457740ea6ecacc4b5bc925790edb15149cf851edd05e49d5543ab3b8b",
+            "from": "0.3.10"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-win-x64.zip",
-          "bytes": 35820547,
-          "sha256": "b9cf4dc851f58c28361e476e0eecdd7dfd2880c37549181aff85768e276e730e",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-win-x64.zip",
+          "bytes": 35870050,
+          "sha256": "6dbfd062e3db472acaa952456c86d7b745590858a7b116d6cba6e8d9c3cb08e9",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.10-6863445/uzdictate-0.3.10-win-x64-patch-from-0.3.9.zip",
-            "bytes": 1836219,
-            "sha256": "5dbf4b5716a6a96a98b6c5143e1c620d013c45144b4e8ba5502e7dea8964dfdc",
-            "from": "0.3.9"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.12-77c6179/uzdictate-0.3.12-win-x64-patch-from-0.3.10.zip",
+            "bytes": 1883064,
+            "sha256": "1a76e05664b0daaf0bd43eaf961ba1f454e5a07a6557fcdbef43e49dd1471ecc",
+            "from": "0.3.10"
           }
         }
       }
