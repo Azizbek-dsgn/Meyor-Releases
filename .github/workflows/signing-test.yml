@@ -14,4 +14,4 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: bash sign-test/test4.sh 2>&1
+      - run: bash sign-test/test5.sh 2>&1
