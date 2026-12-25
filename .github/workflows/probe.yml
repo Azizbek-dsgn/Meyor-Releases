@@ -8,4 +8,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: node probe.cjs
+      - run: node probe2.cjs
