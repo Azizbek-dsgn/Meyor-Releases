@@ -22,7 +22,8 @@ for key in ['mac-arm64', 'mac-x64', 'win-x64']:
 patch = {}
 for key in ['mac-arm64', 'mac-x64', 'win-x64']:
     asar, electron = files.get(f'Meyor-{VERSION}-{key}-app.asar'), files.get(f'Meyor-{VERSION}-{key}-electron.txt')
-    if asar and electron and re.fullmatch(r'\d+\.\d+\.\d+', electron.read_text().strip()):
+    # Windows gets the installer only: the patch helper of Hustler 0.8.6-0.9.28 never runs there (Hustler closed and stayed old).
+    if not key.startswith('win') and asar and electron and re.fullmatch(r'\d+\.\d+\.\d+', electron.read_text().strip()):
         data = asar.read_bytes()
         patch[key] = {'url': f'https://github.com/{REPO}/releases/download/v{VERSION}/{asar.name}', 'sha256': hashlib.sha256(data).hexdigest(),
                       'bytes': len(data), 'electron': electron.read_text().strip()}

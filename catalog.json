@@ -76,12 +76,6 @@
         "sha256": "ab2997cc78b11780bad9a0f2378760cc517ab1c00c507936b13d905cfa7d4bae",
         "bytes": 869959,
         "electron": "44.7.0"
-      },
-      "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/v0.9.28/Meyor-0.9.28-win-x64-app.asar",
-        "sha256": "ab2997cc78b11780bad9a0f2378760cc517ab1c00c507936b13d905cfa7d4bae",
-        "bytes": 869959,
-        "electron": "44.7.0"
       }
     }
   },
