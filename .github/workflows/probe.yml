@@ -1,0 +1,11 @@
+name: Windows spawn probe
+on: { push: { branches: [win-spawn-probe] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    strategy: { matrix: { os: [windows-2022, windows-latest] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node probe.cjs
