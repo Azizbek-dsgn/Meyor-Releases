@@ -116,3 +116,4 @@ footer:not(.foot){border-top:1px solid var(--line);padding:24px 0 40px;color:var
 .video-frame{margin:0 auto;max-width:960px}.video-frame video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000}
 @media(max-width:600px){.how{margin-top:36px}}
 .product-hero .lead+.hint{margin-bottom:14px}
+.doc h2~h1{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}

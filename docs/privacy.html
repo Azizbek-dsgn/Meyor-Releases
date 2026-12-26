@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy — Hustler</title>
-<meta name="description" content="Privacy Policy — Hustler">
+<meta name="description" content="What Hustler, Swible, Voxly, Crewly, Downloader and Tempass store, where it is kept and how to delete it.">
 <link rel="icon" href="hustler.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -16,46 +16,125 @@
   <details class="menu"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav><a href="index.html#apps">Ilovalar</a><a href="install.html">O‘rnatish</a><a href="market.html">Montaj qoidalari</a><a href="changelog.html">Yangiliklar</a><a href="help.html">Yordam</a><div class="langs"><a href="privacy.html" aria-current="true">UZ</a><a href="ru/index.html">RU</a><a href="en/index.html">EN</a></div></nav></details>
 </div></header>
 <main><section class="wrap doc"><h1>Privacy Policy</h1>
-    <p class="date">Last updated: 14 November 2026</p>
-    <p>This policy covers Hustler and the apps it installs (Swible, Swible Lab, Voxly, Tempass), made by Meyor Vision. In short: <strong>your videos, audio and text never leave your computer. Your account record is encrypted so that only the Meyor Vision administrator can read it, and it is stored on GitHub — we run no server of our own.</strong></p>
-
-    <h2>Account (Sign in with Google)</h2>
-    <p>Hustler asks you to sign in with Google and to choose a username. Google’s own sign-in page opens in your browser and sends the result directly back to Hustler on your computer. Hustler requests only <code>openid</code>, <code>email</code> and <code>profile</code>. It does not store Google access or refresh tokens and does not read your Gmail, Drive, contacts or any other Google data.</p>
-    <p>What is kept, and where:</p>
+    <p class="date">Last updated: 26 December 2026 · <a href="#uz">O‘zbekcha</a></p>
+    <p>This policy covers Hustler and the apps it installs: Swible (with Swible Motion and Swible Lab), Voxly, Tempass, Crewly and Downloader, made by Meyor Vision. In short:</p>
     <ul>
-      <li><strong>On your computer:</strong> your name, email, profile picture, Google account ID and username.</li>
-      <li><strong>Account record (encrypted):</strong> the same profile, your username, your computer’s operating system, the versions of Meyor apps installed and when they were last used, and a random ID for each of your computers. Hustler encrypts this record with the administrator’s public key (X25519 + AES-256-GCM) before sending it, and stores it in a private GitHub repository. Only the administrator’s key — kept on the administrator’s own computer and in that repository’s automation secrets — can decrypt it. GitHub sees only encrypted text.</li>
-      <li><strong>Proof of account:</strong> the first record from a computer includes the signed ID token Google returned at sign-in, so that nobody can pretend to be you. It is checked once and then no longer sent or kept.</li>
-      <li><strong>Public, signed by the administrator:</strong> the list of usernames with a pseudonymous account code (a hash, not your email), blocked account codes with the reason, and required updates. Apps read this list to show your username and to apply blocks and required updates.</li>
+      <li><strong>Swible, Voxly and Tempass work on your computer.</strong> We do not receive your videos, recordings, transcripts or time reports.</li>
+      <li><strong>Your Hustler account and your Crewly team data are kept on our server.</strong> The server is a database hosted by Supabase in the European Union (Frankfurt).</li>
+      <li><strong>We do not sell your data or use it for advertising.</strong></li>
     </ul>
-    <p>The administrator uses this only to run the apps: to see how many people use them and which versions, to block accounts that break the rules, to require important updates, and to review the skill market. It is not sold or shared with anyone else.</p>
-    <p><strong>Required updates:</strong> important updates can be made mandatory; Hustler then installs them automatically.</p>
-    <p><strong>Deleting your account:</strong> Hustler → Settings → “Akkauntni o‘chirish” removes your record, username and published skills on the next processing run (within about an hour).</p>
-    <p>Hustler’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-    <h2>Skill market</h2>
-    <p>If you publish a skill, it becomes public in the <a href="https://github.com/Azizbek-dsgn/Swible-Skills">Swible-Skills</a> repository under your username, with the description, tags and optional donation link you entered, after the administrator approves it. A donation link opens an outside site; any payment is between you and the author.</p>
+    <h2>Hustler account</h2>
+    <p>You sign in with Google and choose a username. Google’s own page opens in your browser and returns the result to Hustler. Hustler asks only for <code>openid</code>, <code>email</code> and <code>profile</code>; it does not read your Gmail, contacts or other Google data.</p>
+    <p>On our server we keep:</p>
+    <ul>
+      <li>your name, email, profile picture address and username;</li>
+      <li>for each of your computers: a random ID and a public key, the operating system, the versions of our apps, when they were last used and when the computer was last seen;</li>
+      <li>messages you send through “Support” and reports you make about shared editing rules;</li>
+      <li>if an account is blocked, the reason and the date.</li>
+    </ul>
+    <p>The Meyor Vision administrator can see this. We use it to run the apps, answer support messages, send required updates and block accounts that break the rules. The list of usernames, with a code made from the account (not your email), is public so that the apps can show it.</p>
 
-    <h2>Your videos, audio and text</h2>
-    <p>Subtitles, transcription (Swible, Swible Lab) and dictation (Voxly) run on your computer with local speech models. Your media, recordings and text are not uploaded. Voxly keeps its history and statistics on your computer only.</p>
+    <h2>Shared editing rules</h2>
+    <p>If you publish an editing rule, it becomes public under your username after the administrator approves it, with its description, tags and the donation link you entered. Donations happen on outside sites, between you and the author.</p>
+
+    <h2>Swible, Voxly and Tempass</h2>
+    <p>Subtitles, transcription and dictation run on your computer with local speech models. Voxly’s history and statistics and Tempass’s time records stay on your computer. If you search for stock footage or pictures in Swible, the search words go to Pexels or Openverse.</p>
+
+    <h2>Crewly</h2>
+    <p>Crewly is shared by a team, so its data has to be on the server. We keep:</p>
+    <ul>
+      <li>members: name, email, role, profile photo, and days off;</li>
+      <li>work: content, scripts, tasks, deadlines, comments, links, activity and notifications;</li>
+      <li>money you enter: pay terms, monthly pay sheets, payments, and client names, contacts and prices;</li>
+      <li>publishing: the accounts and release times you add, and the public view, like and comment counts of your published videos;</li>
+      <li>if you connect Telegram, the ID of your chat with the bot.</li>
+    </ul>
+    <p><strong>Who can see it.</strong> Only members of the team, according to their role. The owner and managers see more than other members. A person who leaves loses access, but their name, email and finished work stay in the team’s history. The Meyor Vision administrator can technically reach the database and does so only to keep it working or when you ask for help.</p>
+    <p><strong>Files.</strong> Videos and other files are kept in your team’s own Google Drive or Yandex Disk, not in our database. For Google Drive we ask only for the <code>drive.file</code> permission: Crewly sees only the files and folders it created or that you opened with it. For Yandex Disk we ask for Crewly’s own app folder, disk space information and the account’s email. The access keys are encrypted (AES-256-GCM). You can disconnect the drive in Crewly at any time. Team backups also go to that drive.</p>
+    <p><strong>Client links.</strong> Anyone who has a review link can watch that video and comment for 14 days, or until you cancel the link. We keep the name the client types and the comment.</p>
+    <p><strong>Telegram.</strong> Notifications contain the team name, the content title and the stage, and pass through Telegram.</p>
+    <p><strong>Calendar link.</strong> Anyone who has your personal calendar link can see your deadlines in it. Do not share it.</p>
+
+    <h2>Downloader</h2>
+    <p>Downloader connects directly to the site whose link you paste. Its history and files stay on your computer. If you choose “sign in from browser”, it reads that browser’s cookies on your computer to open the video; they are not sent to us. If you send links from your phone, we keep the ID of your chat with the bot and the links until your computer picks them up.</p>
 
     <h2>AI assistants</h2>
-    <p>If you connect Claude, Codex or Google Antigravity to Swible, the AI app you use talks to Swible on your computer. What you send to that AI is governed by its provider’s own privacy policy (Anthropic, OpenAI or Google). Meyor Vision does not receive it. The free local AI (Ollama) runs entirely on your computer.</p>
+    <p>If you connect Claude, ChatGPT (Codex) or Google Antigravity, what you write to it and what it reads from our apps go to that provider under its own privacy policy. The free local AI (Ollama) runs on your computer.</p>
+    <p>If you turn on connection by link (“Havola orqali ulash”), requests from your AI pass through our server to your computer. We keep your computer’s name and the list of available tools; the requests and answers are deleted within about an hour. It is off until you turn it on.</p>
 
-    <h2>Network use</h2>
-    <p>Hustler connects to GitHub to check for and download updates, and the apps download speech models from Hugging Face the first time. These requests contain no personal information beyond what any download includes (such as your IP address, seen by those services).</p>
+    <h2>Google user data</h2>
+    <p>Our use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-    <h2>Sharing between your computers</h2>
-    <p>Settings sync uses a password-encrypted file you keep yourself (iCloud Drive, Google Drive, a USB stick). It never contains your account or keys.</p>
+    <h2>Other services the apps contact</h2>
+    <p>GitHub (updates), Hugging Face (speech models), Supabase (our server), and Google, Yandex or Telegram if you connect them. Like any website, they see your IP address. Settings sync between your computers uses a password-encrypted file that you keep yourself.</p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li><strong>Hustler account:</strong> Hustler → Settings → “Akkauntni o‘chirish”. Your account record and computers are deleted from the server and your published rules are removed from the list.</li>
+      <li><strong>Crewly team:</strong> the owner can delete the team in Crewly; all of its data is deleted from our server. Files in your Google Drive or Yandex Disk stay there until you delete them.</li>
+      <li><strong>Everything else</strong>, including your sign-in record, support messages or your name in a team you left: write to us on Telegram and we will delete it.</li>
+    </ul>
 
     <h2>Children</h2>
     <p>The apps are not directed to children under 13.</p>
 
     <h2>Changes and contact</h2>
-    <p>We will update this page when the apps change how they handle data. Questions: Telegram <a href="https://t.me/Abdulaziz_kbv">@Abdulaziz_kbv</a>.</p>
+    <p>We update this page when the apps change how they handle data. Questions: Telegram <a href="https://t.me/Abdulaziz_kbv">@Abdulaziz_kbv</a>.</p>
 
-    <h2>O‘zbekcha qisqacha</h2>
-    <p>Video, ovoz va matnlaringiz kompyuteringizdan chiqmaydi. Hustler’ga Google bilan kirish va username tanlash majburiy. Akkaunt yozuvi — ism, email, rasm, username, ilova versiyalari va kompyuter turi — shifrlanib, maxfiy GitHub repo’da saqlanadi; uni faqat admin kaliti ochadi. Ochiq ro‘yxatda faqat username va email emas, taxallusli kod turadi. Muhim yangilanishlar majburiy va avtomatik o‘rnatiladi. Akkauntni Sozlamalar → “Akkauntni o‘chirish” bilan o‘chirasiz. Savollar: Telegram @Abdulaziz_kbv.</p>
+    <h1 id="uz" lang="uz">Maxfiylik siyosati</h1>
+    <p>Bu sahifa Hustler va u o‘rnatadigan ilovalarga tegishli: Swible (Swible Motion va Swible Lab bilan), Voxly, Tempass, Crewly va Downloader. Qisqasi:</p>
+    <ul>
+      <li><strong>Swible, Voxly va Tempass kompyuteringizda ishlaydi.</strong> Videongiz, ovozingiz, matnlaringiz va vaqt hisobotlaringiz bizga kelmaydi.</li>
+      <li><strong>Hustler akkauntingiz va Crewly jamoangiz ma’lumoti serverimizda saqlanadi.</strong> Server — Yevropa Ittifoqidagi (Frankfurt) Supabase bazasi.</li>
+      <li><strong>Ma’lumotingizni sotmaymiz va reklama uchun ishlatmaymiz.</strong></li>
+    </ul>
+
+    <h2>Hustler akkaunti</h2>
+    <p>Google bilan kirasiz va username tanlaysiz. Hustler faqat ism, email va profil rasmini so‘raydi; Gmail, kontaktlar va boshqa Google ma’lumotlarini o‘qimaydi. Serverda quyidagilar saqlanadi:</p>
+    <ul>
+      <li>ism, email, profil rasmi manzili va username;</li>
+      <li>har bir kompyuteringiz uchun: tasodifiy ID va ochiq kalit, tizim turi, ilovalar versiyasi, ilovalar oxirgi ishlatilgan va kompyuter oxirgi ko‘ringan vaqt;</li>
+      <li>yordamga yozgan xabarlaringiz va montaj qoidalariga shikoyatlaringiz;</li>
+      <li>akkaunt bloklansa, sababi va sanasi.</li>
+    </ul>
+    <p>Buni Meyor Vision administratori ko‘ra oladi. Ma’lumot ilovalarni ishlatish, yordam berish, majburiy yangilanishlarni yuborish va qoidabuzarlarni bloklash uchun kerak. Username’lar ro‘yxati ochiq, unda email emas, akkauntdan yasalgan kod turadi.</p>
+
+    <h2>Montaj qoidalari</h2>
+    <p>Qoida chiqarsangiz, administrator tasdiqlagach u username’ingiz, tavsifi, teglari va donat havolasi bilan hammaga ochiq bo‘ladi.</p>
+
+    <h2>Swible, Voxly va Tempass</h2>
+    <p>Subtitr va nutqni tanish kompyuteringizda bajariladi. Voxly tarixi va Tempass vaqt yozuvlari kompyuteringizda qoladi. Swible’da stok video yoki rasm qidirsangiz, qidiruv so‘zi Pexels yoki Openverse’ga boradi.</p>
+
+    <h2>Crewly</h2>
+    <p>Crewly’da jamoa birga ishlaydi, shuning uchun ma’lumoti serverda turadi:</p>
+    <ul>
+      <li>a’zolar: ism, email, vazifa, profil rasmi va dam olish kunlari;</li>
+      <li>ish: kontent, ssenariy, topshiriq, muddat, izoh, havola, harakatlar tarixi va bildirishnomalar;</li>
+      <li>siz kiritgan pul ma’lumoti: oylik shartlari, oylik hisoblar, to‘lovlar, mijozlar nomi, aloqasi va narxlari;</li>
+      <li>chiqarish: siz qo‘shgan akkauntlar va chiqish vaqti, chop etilgan videolarning ochiq ko‘rish, layk va izoh soni;</li>
+      <li>Telegram’ni ulasangiz, bot bilan chatingiz ID raqami.</li>
+    </ul>
+    <p><strong>Kim ko‘radi.</strong> Faqat jamoa a’zolari, har kim o‘z darajasiga qarab. Ega va menejerlar ko‘proq ko‘radi. Jamoadan chiqqan odam ma’lumotni ko‘rmaydi, lekin uning ismi, emaili va bajargan ishi jamoa tarixida qoladi. Meyor Vision administratori bazaga texnik jihatdan kira oladi; buni faqat ishlashini ta’minlash uchun yoki siz yordam so‘raganda qiladi.</p>
+    <p><strong>Fayllar.</strong> Video va fayllar bizning bazada emas, jamoangizning o‘z Google Drive yoki Yandex Disk’ida turadi. Google Drive’da Crewly faqat o‘zi yaratgan yoki siz u bilan ochgan fayllarni ko‘radi. Yandex Disk’da Crewly’ning o‘z papkasi, disk hajmi va akkaunt emaili so‘raladi. Kirish kalitlari shifrlangan. Diskni istalgan payt uzishingiz mumkin. Jamoaning zaxira nusxasi ham shu diskka tushadi.</p>
+    <p><strong>Mijoz havolasi.</strong> Havolasi bor har kim videoni 14 kun yoki siz bekor qilguncha ko‘radi va izoh yozadi. Mijoz yozgan ism va izoh saqlanadi.</p>
+    <p><strong>Telegram.</strong> Xabarda jamoa nomi, kontent nomi va bosqich bo‘ladi va u Telegram orqali o‘tadi.</p>
+    <p><strong>Kalendar havolasi.</strong> Shaxsiy kalendar havolangiz kimda bo‘lsa, muddatlaringizni ko‘radi. Uni boshqalarga bermang.</p>
+
+    <h2>Downloader</h2>
+    <p>Siz qo‘ygan havola saytiga to‘g‘ridan-to‘g‘ri ulanadi. Tarix va fayllar kompyuteringizda qoladi. “Brauzerdan kirish”ni tanlasangiz, brauzer cookie’lari kompyuteringizning o‘zida o‘qiladi, bizga yuborilmaydi. Telefondan havola yuborsangiz, bot bilan chatingiz ID raqami saqlanadi, havolalar esa kompyuteringiz olguncha turadi.</p>
+
+    <h2>AI yordamchilar</h2>
+    <p>Claude, ChatGPT (Codex) yoki Google Antigravity ulasangiz, unga yozganingiz va u ilovalarimizdan o‘qigani shu xizmatga boradi va uning o‘z maxfiylik qoidasi amal qiladi. Bepul AI (Ollama) kompyuteringizda ishlaydi.</p>
+    <p>“Havola orqali ulash”ni yoqsangiz, AI so‘rovlari serverimiz orqali kompyuteringizga o‘tadi. Kompyuter nomi va asboblar ro‘yxati saqlanadi, so‘rov va javoblar taxminan bir soatda o‘chadi. Siz yoqmaguningizcha bu o‘chiq turadi.</p>
+
+    <h2>Ma’lumotni o‘chirish</h2>
+    <ul>
+      <li><strong>Hustler akkaunti:</strong> Hustler → Sozlamalar → “Akkauntni o‘chirish”. Akkaunt yozuvi va kompyuterlaringiz serverdan o‘chadi, chiqargan qoidalaringiz ro‘yxatdan olinadi.</li>
+      <li><strong>Crewly jamoasi:</strong> ega jamoani Crewly’da o‘chiradi, hamma ma’lumoti serverimizdan o‘chadi. Google Drive yoki Yandex Disk’dagi fayllar o‘zingiz o‘chirguncha qoladi.</li>
+      <li><strong>Qolgani</strong>, masalan kirish yozuvi, yordamga yozgan xabarlaringiz yoki siz chiqib ketgan jamoadagi ismingiz: Telegram’da yozing, o‘chirib beramiz.</li>
+    </ul>
+    <p>Savollar: Telegram <a href="https://t.me/Abdulaziz_kbv">@Abdulaziz_kbv</a>.</p>
 </section></main>
 <footer class="foot"><div class="wrap"><p>Subtitr va nutqni tanish kompyuteringizda ishlaydi. AI ulasangiz, so‘rovingiz siz tanlagan AI xizmatiga boradi.</p><div><span>© 2026 Meyor Vision</span><a href="privacy.html">Maxfiylik</a><a href="terms.html">Shartlar</a><a href="https://t.me/Abdulaziz_kbv" rel="noopener">Aloqa: Telegram @Abdulaziz_kbv</a></div></div></footer>
 <script src="download.js"></script>
