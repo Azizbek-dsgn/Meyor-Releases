@@ -105,8 +105,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -160,8 +160,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -214,7 +214,7 @@
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
@@ -227,29 +227,41 @@
       "win": {
         "exe": "downloader.exe"
       },
-      "version": "0.5.3",
-      "revision": "26a43604d90d4b775e217bacbe14ce370743f396",
+      "version": "0.6.0",
+      "revision": "562fb368c8334a4477568cb67d2e4ed39990ca97",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.5.3-26a4360/yukla-0.5.3-mac-arm64.zip",
-          "bytes": 144886547,
-          "sha256": "81f9d41a9ad4720b1e5afe78d968fa0d651d79bb25e4cdd501c619375d23f772"
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-mac-arm64.zip",
+          "bytes": 147883175,
+          "sha256": "a82ad820871da08c1b766e897e7294b4892bb2e46d032cbff52bf5dfcfd000ef",
+          "patch": {
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-mac-arm64-patch-from-0.5.3.zip",
+            "bytes": 3623892,
+            "sha256": "ad8df0ea61d3148e0e6d6bbf3187c917ccff3f865f8e3fa41c28f0fa05d96fd7",
+            "from": "0.5.3"
+          }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.5.3-26a4360/yukla-0.5.3-mac-x64.zip",
-          "bytes": 156422372,
-          "sha256": "dc131cc1784605c243fe60736bccb2133ac937015991bad269bb737526b547c2"
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-mac-x64.zip",
+          "bytes": 159418167,
+          "sha256": "cde560f704879e68c619747c1dc87ee05ecfd57acf0fae8795ac716d2367f59b",
+          "patch": {
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-mac-x64-patch-from-0.5.3.zip",
+            "bytes": 3654686,
+            "sha256": "005a8d72264ca02e4419548537b89860b55b9ccdbb5075abcfd66cfe316fbee4",
+            "from": "0.5.3"
+          }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.5.3-26a4360/yukla-0.5.3-win-x64.zip",
-          "bytes": 181841207,
-          "sha256": "d8a70803e498173ebe8a704b8dd464228589e63e6ec144f8de5baf439837e88a",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-win-x64.zip",
+          "bytes": 184837068,
+          "sha256": "7cf547403f48c80a06e561e398a2de1a03cab47824362638d45b4c5acc52b856",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.5.3-26a4360/yukla-0.5.3-win-x64-patch-from-0.5.2.zip",
-            "bytes": 139071,
-            "sha256": "4f982eddb9e54156d4c069322c0713e1a03479070b6c026ac32e11fafa3e1cd2",
-            "from": "0.5.2"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/yukla-v0.6.0-562fb36/yukla-0.6.0-win-x64-patch-from-0.5.3.zip",
+            "bytes": 3321627,
+            "sha256": "2b6e715aaffd24f16c0bd222974562201d24437e6600287768e1ae92e1589540",
+            "from": "0.5.3"
           }
         }
       }
