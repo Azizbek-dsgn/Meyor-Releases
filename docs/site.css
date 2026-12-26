@@ -47,7 +47,7 @@ header.top{position:sticky;top:0;z-index:5;background:rgba(7,7,8,.78);backdrop-f
 .three li:before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--text);color:#000;font-weight:700;margin-bottom:12px}
 .three p{color:var(--muted);margin:4px 0 0;font-size:14px}
 /* product pages */
-.product-hero{text-align:center}.back{display:inline-block;color:var(--muted);text-decoration:none;font-size:14px;margin-bottom:26px}
+.product-hero{text-align:center}.back{display:block;width:max-content;margin-inline:auto;color:var(--muted);text-decoration:none;font-size:14px;margin-bottom:26px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:64px 20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.card p{color:var(--muted);font-size:14px;margin:6px 0 0}
 /* news, help */
@@ -115,3 +115,4 @@ footer:not(.foot){border-top:1px solid var(--line);padding:24px 0 40px;color:var
 .how{margin-top:56px;text-align:center}.how h2{margin:0 0 20px}
 .video-frame{margin:0 auto;max-width:960px}.video-frame video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000}
 @media(max-width:600px){.how{margin-top:36px}}
+.product-hero .lead+.hint{margin-bottom:14px}

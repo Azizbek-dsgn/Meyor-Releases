@@ -17,9 +17,12 @@ def href(lang, page):
     return ("" if lang == "uz" else "") + page + ".html"
 
 
+DOCS_UZ = ("install", "privacy", "terms")  # written once, no other languages: RU and EN lead to the home page
+
+
 def layout(lang, title, body, page, description=""):
     t, up = UI[lang], prefix(lang)
-    langs = "".join(f'<a href="{(up + ("" if l == "uz" else l + "/")) + page}.html"{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>' for l in LANGS)
+    langs = "".join(f'<a href="{(up + ("" if l == "uz" else l + "/")) + (page if l == "uz" or page not in DOCS_UZ else "index")}.html"{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>' for l in LANGS)
     install = up + "install.html"
     home = ("index.html" if lang != "uz" or not up else "index.html")
     links = (f'<a href="{home}#apps">{t['nav_apps']}</a><a href="{install}">{t['nav_install']}</a>'
@@ -98,13 +101,13 @@ def home(lang):
 QUIZ = {
     "uz": {"title": "Qaysi biri menga kerak?", "q1": "Qayerda montaj qilasiz?", "q2": "Yana nima kerak?", "a1": ["Premiere Pro yoki After Effects", "DaVinci Resolve", "Montaj dasturisiz — oddiy ilova"],
            "a2": ["Gapirib yozish, uchrashuv matni", "Montaj vaqtini o‘lchash", "Jamoa va mijoz bilan ishlash", "Videolarni yuklab olish", "Boshqa hech narsa"], "result": "Sizga:", "get": "Hustler’ni yuklab olish — hammasi bitta tugmada",
-           "why": {"swible": "Premiere va After Effects ichida AI montaj, subtitr va 66 animatsiya", "resolve": "DaVinci’da o‘zbekcha subtitr va animatsiya (Swible for DaVinci)", "lab": "Adobe’siz: subtitr, reels va dublyaj bitta oynada", "voxly": "Gapiring — matn yoziladi; video va uchrashuvlardan matn", "tempass": "Montajga ketgan vaqtni o‘zi o‘lchaydi", "crewly": "Topshiriqlar, hisobot va mijozga kirishsiz ko‘rib chiqish havolasi", "downloader": "YouTube, Instagram, TikTok’dan kerakli sifatda yuklash"}},
+           "why": {"swible": "Premiere va After Effects ichida o‘zbekcha subtitr, podcast, 140 dan ortiq animatsiya va AI montaj", "resolve": "DaVinci’da o‘zbekcha subtitr va animatsiya (Swible for DaVinci)", "lab": "Adobe’siz: subtitr, reels va dublyaj bitta oynada", "voxly": "Gapiring — matn yoziladi; video va uchrashuvlardan matn", "tempass": "Montajga ketgan vaqtni o‘zi o‘lchaydi", "crewly": "Topshiriqlar, hisobot va mijozga kirishsiz ko‘rib chiqish havolasi", "downloader": "YouTube, Instagram, TikTok’dan kerakli sifatda yuklash"}},
     "ru": {"title": "Что мне подходит?", "q1": "Где вы монтируете?", "q2": "Что ещё нужно?", "a1": ["Premiere Pro или After Effects", "DaVinci Resolve", "Без монтажной программы — простое приложение"],
            "a2": ["Печать голосом, текст встреч", "Учёт времени монтажа", "Работа с командой и клиентом", "Скачивание видео", "Больше ничего"], "result": "Вам подойдут:", "get": "Скачать Hustler — всё одной кнопкой",
-           "why": {"swible": "AI-монтаж, субтитры и 66 анимаций в Premiere и After Effects", "resolve": "Узбекские субтитры и анимация в DaVinci (Swible for DaVinci)", "lab": "Без Adobe: субтитры, reels и дубляж в одном окне", "voxly": "Говорите — текст печатается; текст из видео и встреч", "tempass": "Сам считает время на монтаж", "crewly": "Задачи, отчёт и ссылка для клиента без входа", "downloader": "Скачивание с YouTube, Instagram, TikTok в нужном качестве"}},
+           "why": {"swible": "Узбекские субтитры, подкаст, больше 140 анимаций и AI-монтаж в Premiere и After Effects", "resolve": "Узбекские субтитры и анимация в DaVinci (Swible for DaVinci)", "lab": "Без Adobe: субтитры, reels и дубляж в одном окне", "voxly": "Говорите — текст печатается; текст из видео и встреч", "tempass": "Сам считает время на монтаж", "crewly": "Задачи, отчёт и ссылка для клиента без входа", "downloader": "Скачивание с YouTube, Instagram, TikTok в нужном качестве"}},
     "en": {"title": "Which one do I need?", "q1": "Where do you edit?", "q2": "What else do you need?", "a1": ["Premiere Pro or After Effects", "DaVinci Resolve", "No editing app — a simple app"],
            "a2": ["Typing by voice, meeting notes", "Tracking editing time", "Working with a team and clients", "Downloading videos", "Nothing else"], "result": "For you:", "get": "Download Hustler — everything in one click",
-           "why": {"swible": "AI editing, subtitles and 66 animations inside Premiere and After Effects", "resolve": "Uzbek subtitles and animation in DaVinci (Swible for DaVinci)", "lab": "No Adobe: subtitles, reels and dubbing in one window", "voxly": "Speak and it types; text from videos and meetings", "tempass": "Tracks your editing time by itself", "crewly": "Tasks, reports and a no-login review link for clients", "downloader": "Download from YouTube, Instagram, TikTok in the quality you pick"}},
+           "why": {"swible": "Uzbek subtitles, podcasts, over 140 animations and AI editing in Premiere and After Effects", "resolve": "Uzbek subtitles and animation in DaVinci (Swible for DaVinci)", "lab": "No Adobe: subtitles, reels and dubbing in one window", "voxly": "Speak and it types; text from videos and meetings", "tempass": "Tracks your editing time by itself", "crewly": "Tasks, reports and a no-login review link for clients", "downloader": "Download from YouTube, Instagram, TikTok in the quality you pick"}},
 }
 
 
@@ -156,7 +159,7 @@ def changelog(lang):
 <p class="lead" id="versions">{t['current']}: …</p></div></section>
 <section class="wrap"><ol class="timeline">{items}</ol></section>
 <script>fetch('https://raw.githubusercontent.com/Azizbek-dsgn/Meyor-Releases/main/catalog.json',{{cache:'no-store'}}).then(r=>r.json()).then(c=>{{
-const v=[['Hustler',c.meyor],['Swible',c.uzscribe],['Swible Lab',c.uzscribeDesktop],['Voxly',(c.products||{{}}).uzdictate],['Tempass',c.tempo]].filter(x=>x[1]).map(x=>x[0]+' '+x[1].version);
+const v=[['Hustler',c.meyor],['Swible',c.uzscribe],['Swible Lab',c.uzscribeDesktop],['Voxly',(c.products||{{}}).uzdictate],['Crewly',(c.products||{{}})['montaj-hub']],['Downloader',(c.products||{{}}).yukla],['Tempass',c.tempo]].filter(x=>x[1]).map(x=>x[0]+' '+x[1].version);
 document.getElementById('versions').textContent={json.dumps(t['current'])}+': '+v.join(' · ');}}).catch(()=>{{}});</script>"""
     return layout(lang, f"{t['nav_news']} — Hustler", body, "changelog")
 
@@ -199,7 +202,7 @@ def doc_page(name):
 
 
 def main():
-    for name in ("install", "privacy", "terms"):
+    for name in DOCS_UZ:
         (DOCS / f"{name}.html").write_text(doc_page(name), encoding="utf-8")
     for lang in LANGS:
         out = DOCS if lang == "uz" else DOCS / lang
