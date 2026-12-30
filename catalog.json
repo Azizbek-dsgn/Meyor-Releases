@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "tempo": {
-    "version": "0.3.6",
-    "revision": "f561b018e4781034128482003905fbfc3dfd56e4",
+    "version": "0.3.7",
+    "revision": "c91154499eab47f744bab77b794fd298bd94eeb9",
     "channel": "beta",
     "assets": {
       "mac-arm64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.6-f561b01/tempo-0.3.6-mac-arm64.dmg",
-        "bytes": 5461512,
-        "sha256": "e2e1cad41e0e8e271388be4fbdb03f10ec54a72d46657bd92e04da24e5c1b0a6"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.7-c911544/tempo-0.3.7-mac-arm64.dmg",
+        "bytes": 5796434,
+        "sha256": "4bb066cf2598fb085f44700c2c9c327e42cf5433138813ecedba5878327d1ff1"
       },
       "mac-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.6-f561b01/tempo-0.3.6-mac-x64.dmg",
-        "bytes": 5633750,
-        "sha256": "46d25ecf5003b36e6c2117db1418c89b49ca14181f4cec817b3e161aa47d28db"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.7-c911544/tempo-0.3.7-mac-x64.dmg",
+        "bytes": 5945715,
+        "sha256": "876fc84945aa860d0c31fb6c9417b9dfe845451fe830cc283056b0a4d3ab9843"
       },
       "win-x64": {
-        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.6-f561b01/tempo-0.3.6-win-x64.exe",
-        "bytes": 3499512,
-        "sha256": "6a59a89352e47e9702913e5b146cb71dfac968159a9d39a77dee105196b60400"
+        "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/tempo-v0.3.7-c911544/tempo-0.3.7-win-x64.exe",
+        "bytes": 3810515,
+        "sha256": "58f27a2968ad77792986c72464943ee6ebd6e6730772a16b375ae05b52ea84a3"
       }
     }
   },
@@ -105,8 +105,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -160,8 +160,8 @@
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -214,7 +214,7 @@
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
