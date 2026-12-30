@@ -105,8 +105,8 @@
   "products": {
     "uzdictate": {
       "name": "Voxly",
-      "detail": "Tugmani bosib gapiring \u2014 matn istalgan dasturda kursor turgan joyga yoziladi. O\u2018zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
-      "note": "Birinchi ochilishda o\u2018zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o\u2018rnatilgan bo\u2018lsa, uning modeli ishlatiladi.",
+      "detail": "Tugmani bosib gapiring — matn istalgan dasturda kursor turgan joyga yoziladi. O‘zbekcha, shevalar va aralash nutq; lotin yoki kirill; internetsiz.",
+      "note": "Birinchi ochilishda o‘zbekcha nutq modeli (~2.3 GB) bir marta yuklanadi; Swible o‘rnatilgan bo‘lsa, uning modeli ishlatiladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Voxly.app",
@@ -119,49 +119,49 @@
         "exe": "UzDictate.exe"
       },
       "data": "UzDictate",
-      "version": "0.3.22",
-      "revision": "62d5b5f3a11a0f00c3b85777f507952f1c5b3973",
+      "version": "0.3.23",
+      "revision": "9468a56cebaeca09fcf694c020b1ba45134b977c",
       "channel": "beta",
       "assets": {
         "mac-arm64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-mac-arm64.zip",
-          "bytes": 42838653,
-          "sha256": "bdfa04e26c3963adfa761ae47bd9ff8af89efc04f95dd834160412fa1b148264",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-mac-arm64.zip",
+          "bytes": 43158313,
+          "sha256": "9ebff76c71f1a49d221c256b66e811b7fd9827a59a4d2c36b39ff332f8dd1df0",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-mac-arm64-patch-from-0.3.21.zip",
-            "bytes": 10694003,
-            "sha256": "359ab06c902f7f0befefe20a96379f379fa76e8eb270e3e5370a3e5abb2c05c9",
-            "from": "0.3.21"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-mac-arm64-patch-from-0.3.22.zip",
+            "bytes": 11022270,
+            "sha256": "8c81f95f8b3c70f10bd53c60020c65dc170e7735e7e1a04a5c309d915a1337dd",
+            "from": "0.3.22"
           }
         },
         "mac-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-mac-x64.zip",
-          "bytes": 46176331,
-          "sha256": "54b907c452fa314324119dbe5e007fb3556a9bc0fcd5d63b4ca84c7445763485",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-mac-x64.zip",
+          "bytes": 46496006,
+          "sha256": "434a342fe476d4ad0c23813f16d495717fce0cde68b02825d10255deae6e9b6e",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-mac-x64-patch-from-0.3.21.zip",
-            "bytes": 10551821,
-            "sha256": "2c641762d9479d7f87e10d33a22aac0cdcfd5f3d3ff11838ec54dca1d1a6d86c",
-            "from": "0.3.21"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-mac-x64-patch-from-0.3.22.zip",
+            "bytes": 10880104,
+            "sha256": "0478148891b39fadcb1875bcba11262d45bd463d70e94c8ebd2498a1cb2145c6",
+            "from": "0.3.22"
           }
         },
         "win-x64": {
-          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-win-x64.zip",
-          "bytes": 35918477,
-          "sha256": "e811ec1830608550eaf557448a9ecc28b64d7528e9aa4cac43849b019fbe7f58",
+          "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-win-x64.zip",
+          "bytes": 36234575,
+          "sha256": "dc330d65ad3c2f331bfd4f2a50f4f45e8309a59f993c8b222a3f260c31065355",
           "patch": {
-            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.22-62d5b5f/uzdictate-0.3.22-win-x64-patch-from-0.3.21.zip",
-            "bytes": 1930951,
-            "sha256": "d3b2728a551ded08448bdefa4d109065af07d5d277d872f93ddb9dc5ea077c34",
-            "from": "0.3.21"
+            "url": "https://github.com/Azizbek-dsgn/Meyor-Releases/releases/download/uzdictate-v0.3.23-9468a56/uzdictate-0.3.23-win-x64-patch-from-0.3.22.zip",
+            "bytes": 2255653,
+            "sha256": "0aad7356b8d6efd9f7e1fa4b27b2dfa072b826c7e2db5e64420468e9fc7b6d23",
+            "from": "0.3.22"
           }
         }
       }
     },
     "montaj-hub": {
       "name": "Crewly",
-      "detail": "Montaj fayllarini o\u2018zi tartiblaydi: Boshlanmagan \u2192 Ishlanyapti \u2192 Tugadi papkalari, footage/audio/grafika bo\u2018yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
-      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo\u2018limiga Google akkaunt yoki email orqali kiriladi.",
+      "detail": "Montaj fayllarini o‘zi tartiblaydi: Boshlanmagan → Ishlanyapti → Tugadi papkalari, footage/audio/grafika bo‘yicha saralash, kamera kartasidan xavfsiz nusxa. Jamoa uchun CRM: vazifa berish, bosqichlar, tekshiruv va izohlar.",
+      "note": "Fayllar kompyuteringizda qoladi. Jamoa bo‘limiga Google akkaunt yoki email orqali kiriladi.",
       "host": "Mustaqil ilova",
       "mac": {
         "app": "Crewly.app",
@@ -214,7 +214,7 @@
     },
     "yukla": {
       "name": "Downloader",
-      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko\u2018rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
+      "detail": "YouTube, Instagram, TikTok, Pinterest va boshqa saytlardan video yoki ovozni tanlangan sifatda yuklaydi: hajmi oldindan ko‘rinadi, foiz va MB bilan jarayon, montaj uchun H.264 MP4.",
       "note": "yt-dlp birinchi ishga tushirishda yuklanadi. Faqat huquqingiz bor kontentni yuklang.",
       "host": "Mustaqil ilova",
       "mac": {
