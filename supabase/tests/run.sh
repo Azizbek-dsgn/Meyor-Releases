@@ -17,6 +17,7 @@ PSQL="psql -h /tmp -p $PORT -U postgres -X -q -v ON_ERROR_STOP=1"
 DB=hustler_test
 $PSQL -c "create database $DB" >/dev/null
 $PSQL -d $DB -f stub-supabase.sql >/dev/null
+$PSQL -d $DB -f stub-meyor.sql >/dev/null
 # Every migration twice, in order: the second pass proves they are re-runnable.
 shopt -s nullglob
 for pass in 1 2; do
